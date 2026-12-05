@@ -5456,5 +5456,17 @@
       "mv": 5.91,
       "fm": 5.84
     }
+  },
+  "fcit_7159": {
+    "lastYearStats": {
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 0,
+      "fm": 0
+    }
   }
 }
