@@ -154,9 +154,9 @@ export const FANTACALCIO_IT_LISTONE: Player[] = [
     "role": "A",
     "team": "Inter",
     "basePrice": 16,
-    "expectedFantaAvg": 6.6,
+    "expectedFantaAvg": 7.2,
     "expectedGoalsAssists": "N/A",
-    "tier": 2,
+    "tier": 1,
     "notes": "Aggiornato automaticamente da fantacalcio.it",
     "fairValueBracket": "119-161 FM",
     "fvm": 140,
@@ -9951,6 +9951,19 @@ export const FANTACALCIO_IT_LISTONE: Player[] = [
     "fm": 0,
     "goals": 0,
     "assists": 0
+  },
+  {
+    "id": "fcit_7652",
+    "name": "Vinciati",
+    "role": "A",
+    "team": "Udinese",
+    "basePrice": 1,
+    "expectedFantaAvg": 6.1,
+    "expectedGoalsAssists": "N/A",
+    "tier": 3,
+    "notes": "Aggiornato automaticamente da fantacalcio.it",
+    "fairValueBracket": "1-1 FM",
+    "fvm": 1
   },
   {
     "id": "fcit_7653",
