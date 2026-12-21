@@ -38,18 +38,18 @@
     },
     "aiForecast": "Top player assoluto e rigorista dell'Inter: certezza per il primo slot d'attacco all'asta, garantisce titolarità fissa e abbondante doppia cifra di bonus."
   },
-  "fcit_2379": {
+  "fcit_6435": {
     "lastYearStats": {
-      "appearances": 29,
-      "starterAppearances": 28,
-      "goals": 6,
-      "assists": 4,
+      "appearances": 32,
+      "starterAppearances": 18,
+      "goals": 10,
+      "assists": 5,
       "yellowCards": 4,
-      "redCards": 1,
-      "mv": 6.33,
-      "fm": 6.98
+      "redCards": 0,
+      "mv": 6.16,
+      "fm": 7.19
     },
-    "aiForecast": "Perno intoccabile della mediana del Milan, garantisce titolarità e ottimi bonus pesanti da secondo/terzo slot alto: profilo affidabile su cui puntare forte all'asta."
+    "aiForecast": "Punta affidabile e integrata nei meccanismi atalantini, garantirà ottimo minutaggio e bonus pesanti; da prendere come secondo o terzo slot d'attacco all'asta."
   },
   "fcit_2423": {
     "lastYearStats": {
@@ -64,19 +64,6 @@
     },
     "aiForecast": "Top di reparto al fantacalcio: titolarità garantita, bonus pesanti tra gol e assist e rigorista designato nel Milan. Da acquistare come primo slot di centrocampo."
   },
-  "fcit_6435": {
-    "lastYearStats": {
-      "appearances": 32,
-      "starterAppearances": 18,
-      "goals": 10,
-      "assists": 5,
-      "yellowCards": 4,
-      "redCards": 0,
-      "mv": 6.16,
-      "fm": 7.19
-    },
-    "aiForecast": "Punta affidabile e integrata nei meccanismi atalantini, garantirà ottimo minutaggio e bonus pesanti; da prendere come secondo o terzo slot d'attacco all'asta."
-  },
   "fcit_6875": {
     "lastYearStats": {
       "appearances": 35,
@@ -89,19 +76,6 @@
       "fm": 7.3
     },
     "aiForecast": "Top di reparto e fulcro del Como di Fabregas: garantisce titolarità, bonus pesanti e ottimi voti. Da acquistare come 1° slot a centrocampo a cifre importanti."
-  },
-  "fcit_7017": {
-    "lastYearStats": {
-      "appearances": 36,
-      "starterAppearances": 0,
-      "goals": 14,
-      "assists": 1,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 6.18,
-      "fm": 7.38
-    },
-    "aiForecast": "Punto di riferimento offensivo di"
   },
   "fcit_7071": {
     "lastYearStats": {
@@ -116,6 +90,32 @@
     },
     "aiForecast": "Giovane in forte ascesa e fresco di rinnovo, parte come prima alternativa offensiva: ottimo colpo da rotazione e quarto slot che garantisce buon minutaggio e diversi bonus a voto."
   },
+  "fcit_2379": {
+    "lastYearStats": {
+      "appearances": 29,
+      "starterAppearances": 28,
+      "goals": 6,
+      "assists": 4,
+      "yellowCards": 4,
+      "redCards": 1,
+      "mv": 6.33,
+      "fm": 6.98
+    },
+    "aiForecast": "Perno intoccabile della mediana del Milan, garantisce titolarità e ottimi bonus pesanti da secondo/terzo slot alto: profilo affidabile su cui puntare forte all'asta."
+  },
+  "fcit_7017": {
+    "lastYearStats": {
+      "appearances": 36,
+      "starterAppearances": 0,
+      "goals": 14,
+      "assists": 1,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 6.18,
+      "fm": 7.38
+    },
+    "aiForecast": "Punto di riferimento offensivo di"
+  },
   "fcit_632": {
     "lastYearStats": {
       "appearances": 26,
@@ -129,6 +129,19 @@
     },
     "aiForecast": "Capitano e punto fermo della Lazio di Gattuso, cerca riscatto dopo una stagione opaca: all asta resta un secondo/terzo slot di centrocampo con bonus nei piedi."
   },
+  "fcit_6398": {
+    "lastYearStats": {
+      "appearances": 27,
+      "starterAppearances": 18,
+      "goals": 5,
+      "assists": 1,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 6.04,
+      "fm": 6.63
+    },
+    "aiForecast": "Esterno offensivo di buona rotazione: se listato centrocampista è un ottimo 4°-5° slot per garantire presenze e qualche bonus sporadico a cifre contenute."
+  },
   "fcit_5734": {
     "lastYearStats": {
       "appearances": 32,
@@ -141,6 +154,42 @@
       "fm": 6.83
     },
     "aiForecast": "Titolare affidabile sulla trequarti giallorossa: garantisce minutaggio e un buon mix di gol e assist, ottimo secondo/terzo slot per l'attacco all'asta fantacalcio."
+  },
+  "fcit_6556": {
+    "lastYearStats": {
+      "appearances": 23,
+      "starterAppearances": 0,
+      "goals": 4,
+      "assists": 2,
+      "yellowCards": 4,
+      "redCards": 1,
+      "mv": 6.02,
+      "fm": 6.5
+    }
+  },
+  "fcit_6869": {
+    "lastYearStats": {
+      "appearances": 32,
+      "starterAppearances": 30,
+      "goals": 2,
+      "assists": 0,
+      "yellowCards": 11,
+      "redCards": 1,
+      "mv": 6.16,
+      "fm": 6.14
+    },
+    "aiForecast": "Perno inamovibile della difesa di Fabregas e pericoloso sui piazzati: ottimo titolare al fanta per rendimento e minutaggio, occhio solo ai troppi malus da cartellino."
+  },
+  "fcit_7472": {
+    "lastYearStats": {
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    "aiForecast": "Regista del neopromosso Frosinone e specialista dei piazzati: ottimo per gli ultimi slot a pochi crediti, garantisce titolarità e qualche bonus leggero da fermo."
   },
   "fcit_2194": {
     "lastYearStats": {
@@ -168,54 +217,8 @@
     },
     "aiForecast": "Resta a Napoli con Allegri: top per qualità e piazzati ma occhio alla tenuta fisica e al turnover, da prendere come primo-secondo slot a prezzo ragionato."
   },
-  "fcit_7472": {
-    "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0
-    },
-    "aiForecast": "Regista del neopromosso Frosinone e specialista dei piazzati: ottimo per gli ultimi slot a pochi crediti, garantisce titolarità e qualche bonus leggero da fermo."
-  },
-  "fcit_6398": {
-    "lastYearStats": {
-      "appearances": 27,
-      "starterAppearances": 18,
-      "goals": 5,
-      "assists": 1,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 6.04,
-      "fm": 6.63
-    },
-    "aiForecast": "Esterno offensivo di buona rotazione: se listato centrocampista è un ottimo 4°-5° slot per garantire presenze e qualche bonus sporadico a cifre contenute."
-  },
-  "fcit_6556": {
-    "lastYearStats": {
-      "appearances": 23,
-      "starterAppearances": 0,
-      "goals": 4,
-      "assists": 2,
-      "yellowCards": 4,
-      "redCards": 1,
-      "mv": 6.02,
-      "fm": 6.5
-    }
-  },
-  "fcit_6869": {
-    "lastYearStats": {
-      "appearances": 32,
-      "starterAppearances": 30,
-      "goals": 2,
-      "assists": 0,
-      "yellowCards": 11,
-      "redCards": 1,
-      "mv": 6.16,
-      "fm": 6.14
-    },
-    "aiForecast": "Perno inamovibile della difesa di Fabregas e pericoloso sui piazzati: ottimo titolare al fanta per rendimento e minutaggio, occhio solo ai troppi malus da cartellino."
+  "fcit_7551": {
+    "aiForecast": "Nuovo acquisto e titolare designato sulla trequarti del Frosinone: ottima visione di gioco, batte i piazzati ed è una scommessa low-cost molto intrigante da bonus per completare il centrocampo all'asta."
   },
   "fcit_6530": {
     "lastYearStats": {
@@ -228,21 +231,18 @@
     },
     "aiForecast": "Protagonista della promozione con 15"
   },
-  "fcit_6646": {
+  "fcit_1870": {
     "lastYearStats": {
-      "appearances": 32,
-      "starterAppearances": 0,
-      "goals": 6,
-      "assists": 3,
-      "yellowCards": 0,
+      "appearances": 34,
+      "starterAppearances": 31,
+      "goals": 3,
+      "assists": 9,
+      "yellowCards": 7,
       "redCards": 0,
-      "mv": 5.98,
-      "fm": 6.64
+      "mv": 6.28,
+      "fm": 6.71
     },
-    "aiForecast": "Attaccante mobile di raccordo utile per completare il reparto: garantisce presenze costanti e buoni voti, ma con bonus moderati (6-8 gol). Ottimo 3°-4° slot a costi contenuti."
-  },
-  "fcit_7551": {
-    "aiForecast": "Nuovo acquisto e titolare designato sulla trequarti del Frosinone: ottima visione di gioco, batte i piazzati ed è una scommessa low-cost molto intrigante da bonus per completare il centrocampo all'asta."
+    "aiForecast": "Perno intoccabile della mediana nerazzurra: garantisce voti eccellenti, titolarità fissa e continuità di bonus leggeri. Va acquistato come primo slot a centrocampo a circa il 7-8% del budget."
   },
   "fcit_2848": {
     "lastYearStats": {
@@ -254,19 +254,6 @@
       "redCards": 0,
       "mv": 5.89,
       "fm": 5.89
-    }
-  },
-  "fcit_7181": {
-    "aiForecast": "Laterale a tutta fascia con propensione al bonus offensivo; titolare di fascia della Roma da prendere come ottimo terzo slot per la difesa al fanta.",
-    "lastYearStats": {
-      "appearances": 30,
-      "starterAppearances": 0,
-      "goals": 5,
-      "assists": 0,
-      "yellowCards": 5,
-      "redCards": 2,
-      "mv": 6.12,
-      "fm": 6.47
     }
   },
   "fcit_4777": {
@@ -282,42 +269,18 @@
     },
     "aiForecast": "Top di reparto assoluto con ottimo vizio del gol e tempi di inserimento perfetti, punto fermo del centrocppo partenopeo e garanzia di bonus pesante all'asta fantacalcio."
   },
-  "fcit_4896": {
+  "fcit_6646": {
     "lastYearStats": {
-      "appearances": 18,
+      "appearances": 32,
       "starterAppearances": 0,
-      "goals": 2,
-      "assists": 1,
-      "yellowCards": 1,
+      "goals": 6,
+      "assists": 3,
+      "yellowCards": 0,
       "redCards": 0,
-      "mv": 5.94,
-      "fm": 6.31
-    }
-  },
-  "fcit_5298": {
-    "lastYearStats": {
-      "appearances": 23,
-      "starterAppearances": 0,
-      "goals": 3,
-      "assists": 1,
-      "yellowCards": 2,
-      "redCards": 1,
-      "mv": 5.83,
-      "fm": 6.17
-    }
-  },
-  "fcit_2167": {
-    "lastYearStats": {
-      "appearances": 34,
-      "starterAppearances": 26,
-      "goals": 10,
-      "assists": 1,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 6.06,
-      "fm": 6.76
+      "mv": 5.98,
+      "fm": 6.64
     },
-    "aiForecast": "Rigorista e punto fermo dell'attacco rossoblù, garantisce costanza di rendimento e doppia cifra di gol: all'asta del fantacalcio resta un primo slot assoluto di centrocampo."
+    "aiForecast": "Attaccante mobile di raccordo utile per completare il reparto: garantisce presenze costanti e buoni voti, ma con bonus moderati (6-8 gol). Ottimo 3°-4° slot a costi contenuti."
   },
   "fcit_4463": {
     "lastYearStats": {
@@ -331,18 +294,92 @@
       "fm": 6.88
     }
   },
-  "fcit_7126": {
+  "fcit_5436": {
     "lastYearStats": {
-      "appearances": 25,
-      "starterAppearances": 17,
-      "goals": 6,
-      "assists": 3,
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
       "yellowCards": 0,
-      "redCards": 0,
-      "mv": 6.3,
-      "fm": 7.14
+      "redCards": 0
     },
-    "aiForecast": "Ottimo secondo/terzo slot a centrocampo: tanta qualità ed estro sulla trequarti di Fabregas, garantisce titolarità e bonus costanti sia con i gol che con gli assist. [1.1.5, 1.1."
+    "aiForecast": "Tornato in prestito al Frosinone neopromosso, sarà il centravanti di riferimento: scommessa low-cost ideale da 5°-6° slot in leghe numerose."
+  },
+  "fcit_6052": {
+    "lastYearStats": {
+      "appearances": 33,
+      "starterAppearances": 32,
+      "goals": 12,
+      "assists": 5,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 6.21,
+      "fm": 7.44
+    },
+    "aiForecast": "Punto fermo dell'attacco del Napoli dopo il riscatto: garantisce titolarità e doppia cifra, da trattare come 1°/2° slot alto per l'asta 2026/27."
+  },
+  "fcit_7023": {
+    "lastYearStats": {
+      "appearances": 37,
+      "starterAppearances": 34,
+      "goals": 9,
+      "assists": 0,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 5.99,
+      "fm": 6.65
+    },
+    "aiForecast": "Nuovo centravanti titolare della Fiorentina dopo l'ottima annata a Parma: profilo fisico e da bonus aerei, ottimo terzo slot per completare il tridente d'attacco con discreta regolarità."
+  },
+  "fcit_7181": {
+    "aiForecast": "Laterale a tutta fascia con propensione al bonus offensivo; titolare di fascia della Roma da prendere come ottimo terzo slot per la difesa al fanta.",
+    "lastYearStats": {
+      "appearances": 30,
+      "starterAppearances": 0,
+      "goals": 5,
+      "assists": 0,
+      "yellowCards": 5,
+      "redCards": 2,
+      "mv": 6.12,
+      "fm": 6.47
+    }
+  },
+  "fcit_5422": {
+    "lastYearStats": {
+      "appearances": 31,
+      "starterAppearances": 24,
+      "goals": 2,
+      "assists": 5,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 6.1,
+      "fm": 6.4
+    },
+    "aiForecast": "Jolly prezioso per duttilità sulle fasce nerazzurre; garantisce buon minutaggio e qualche bonus leggero, ideale come 5°-6° slot a centrocampo da ruotare in base al calendario."
+  },
+  "fcit_4896": {
+    "lastYearStats": {
+      "appearances": 18,
+      "starterAppearances": 0,
+      "goals": 2,
+      "assists": 1,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 5.94,
+      "fm": 6.31
+    }
+  },
+  "fcit_4970": {
+    "lastYearStats": {
+      "appearances": 19,
+      "starterAppearances": 0,
+      "goals": 3,
+      "assists": 1,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 6.18,
+      "fm": 6.68
+    }
   },
   "fcit_254": {
     "lastYearStats": {
@@ -356,19 +393,6 @@
       "fm": 7.64
     },
     "aiForecast": "Top di reparto assoluto al fantacalcio: titolare inamovibile a tutta fascia, garanzia costante di bonus tra gol, assist e piazzati. Da prendere assolutamente come"
-  },
-  "fcit_1870": {
-    "lastYearStats": {
-      "appearances": 34,
-      "starterAppearances": 31,
-      "goals": 3,
-      "assists": 9,
-      "yellowCards": 7,
-      "redCards": 0,
-      "mv": 6.28,
-      "fm": 6.71
-    },
-    "aiForecast": "Perno intoccabile della mediana nerazzurra: garantisce voti eccellenti, titolarità fissa e continuità di bonus leggeri. Va acquistato come primo slot a centrocampo a circa il 7-8% del budget."
   },
   "fcit_2788": {
     "lastYearStats": {
@@ -397,32 +421,6 @@
     },
     "aiForecast": "Secondo di Provedel alla Lazio, affidabile quando chiamato in causa ma con pochissimo spazio se il titolare è integro. Da prendere all'asta esclusivamente in coppia con il primo portiere per completare il reparto."
   },
-  "fcit_7314": {
-    "lastYearStats": {
-      "appearances": 17,
-      "starterAppearances": 17,
-      "goals": 3,
-      "assists": 2,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 6.06,
-      "fm": 6.56
-    },
-    "aiForecast": "Titolare fisso del centrocampo biancoceleste e abile negli inserimenti: ottimo 3°-4° slot per la mediana al fantacalcio, garantisce titolarità e un discreto bottino di bonus."
-  },
-  "fcit_6052": {
-    "lastYearStats": {
-      "appearances": 33,
-      "starterAppearances": 32,
-      "goals": 12,
-      "assists": 5,
-      "yellowCards": 1,
-      "redCards": 0,
-      "mv": 6.21,
-      "fm": 7.44
-    },
-    "aiForecast": "Punto fermo dell'attacco del Napoli dopo il riscatto: garantisce titolarità e doppia cifra, da trattare come 1°/2° slot alto per l'asta 2026/27."
-  },
   "fcit_2061": {
     "lastYearStats": {
       "appearances": 32,
@@ -436,31 +434,17 @@
     },
     "aiForecast": "Perno dell attacco del nuovo Torino di Abate, Simeone parte titolare indiscusso ed e un ottimo 2 o 3 slot per il fanta garantendo buona continuita e puntando alla doppia cifra."
   },
-  "fcit_5422": {
+  "fcit_5298": {
     "lastYearStats": {
-      "appearances": 31,
-      "starterAppearances": 24,
-      "goals": 2,
-      "assists": 5,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 6.1,
-      "fm": 6.4
-    },
-    "aiForecast": "Jolly prezioso per duttilità sulle fasce nerazzurre; garantisce buon minutaggio e qualche bonus leggero, ideale come 5°-6° slot a centrocampo da ruotare in base al calendario."
-  },
-  "fcit_4734": {
-    "lastYearStats": {
-      "appearances": 31,
-      "starterAppearances": 32,
-      "goals": 1,
-      "assists": 3,
-      "yellowCards": 6,
-      "redCards": 0,
-      "mv": 6,
-      "fm": 6.1
-    },
-    "aiForecast": "Titolare affidabile sulla corsia sinistra del Bologna, garantisce continuità di rendimento e costanti"
+      "appearances": 23,
+      "starterAppearances": 0,
+      "goals": 3,
+      "assists": 1,
+      "yellowCards": 2,
+      "redCards": 1,
+      "mv": 5.83,
+      "fm": 6.17
+    }
   },
   "fcit_184": {
     "lastYearStats": {
@@ -475,41 +459,44 @@
     },
     "aiForecast": "Jolly offensivo di qualità ed esperienza nel Bologna: ottimo 4°-5° slot di centrocampo, garantisce presenze a voto, bonus sporadici e piazzati."
   },
-  "fcit_5436": {
+  "fcit_2167": {
     "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0
-    },
-    "aiForecast": "Tornato in prestito al Frosinone neopromosso, sarà il centravanti di riferimento: scommessa low-cost ideale da 5°-6° slot in leghe numerose."
-  },
-  "fcit_4970": {
-    "lastYearStats": {
-      "appearances": 19,
-      "starterAppearances": 0,
-      "goals": 3,
+      "appearances": 34,
+      "starterAppearances": 26,
+      "goals": 10,
       "assists": 1,
-      "yellowCards": 1,
+      "yellowCards": 2,
       "redCards": 0,
-      "mv": 6.18,
-      "fm": 6.68
-    }
-  },
-  "fcit_152": {
-    "lastYearStats": {
-      "appearances": 30,
-      "starterAppearances": 22,
-      "goals": 6,
-      "assists": 2,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 6.25,
-      "fm": 6.8
+      "mv": 6.06,
+      "fm": 6.76
     },
-    "aiForecast": "Mezzala di qualità e inserimento, garanzia di presenze e bonus costanti ma soggetta al turnover nerazzurro: ottimo 3° o 4° slot per il vostro centrocampo."
+    "aiForecast": "Rigorista e punto fermo dell'attacco rossoblù, garantisce costanza di rendimento e doppia cifra di gol: all'asta del fantacalcio resta un primo slot assoluto di centrocampo."
+  },
+  "fcit_7126": {
+    "lastYearStats": {
+      "appearances": 25,
+      "starterAppearances": 17,
+      "goals": 6,
+      "assists": 3,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 6.3,
+      "fm": 7.14
+    },
+    "aiForecast": "Ottimo secondo/terzo slot a centrocampo: tanta qualità ed estro sulla trequarti di Fabregas, garantisce titolarità e bonus costanti sia con i gol che con gli assist. [1.1.5, 1.1."
+  },
+  "fcit_7314": {
+    "lastYearStats": {
+      "appearances": 17,
+      "starterAppearances": 17,
+      "goals": 3,
+      "assists": 2,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 6.06,
+      "fm": 6.56
+    },
+    "aiForecast": "Titolare fisso del centrocampo biancoceleste e abile negli inserimenti: ottimo 3°-4° slot per la mediana al fantacalcio, garantisce titolarità e un discreto bottino di bonus."
   },
   "fcit_4510": {
     "lastYearStats": {
@@ -524,18 +511,18 @@
     },
     "aiForecast": "Top di reparto imprescindibile: garantisce bonus pesanti, titolarità fissa e ottimi voti, da acquistare come primo slot all'asta."
   },
-  "fcit_7023": {
+  "fcit_536": {
     "lastYearStats": {
-      "appearances": 37,
-      "starterAppearances": 34,
-      "goals": 9,
-      "assists": 0,
-      "yellowCards": 5,
+      "appearances": 33,
+      "starterAppearances": 25,
+      "goals": 2,
+      "assists": 5,
+      "yellowCards": 4,
       "redCards": 0,
-      "mv": 5.99,
-      "fm": 6.65
+      "mv": 6.09,
+      "fm": 6.36
     },
-    "aiForecast": "Nuovo centravanti titolare della Fiorentina dopo l'ottima annata a Parma: profilo fisico e da bonus aerei, ottimo terzo slot per completare il tridente d'attacco con discreta regolarità."
+    "aiForecast": "Titolare affidabile sulla fascia destra e prezioso rifinitore da 3° slot a centrocampo, con ottima regolarità di voto anche se meno esplosivo in zona gol."
   },
   "fcit_6684": {
     "lastYearStats": {
@@ -550,18 +537,18 @@
     },
     "aiForecast": "Titolare affidabile e incursore pericoloso: ottimo per completare il centrocampo, garantisce voti costanti e qualche bonus pesante."
   },
-  "fcit_5995": {
+  "fcit_4734": {
     "lastYearStats": {
       "appearances": 31,
-      "starterAppearances": 26,
-      "goals": 3,
-      "assists": 5,
-      "yellowCards": 4,
+      "starterAppearances": 32,
+      "goals": 1,
+      "assists": 3,
+      "yellowCards": 6,
       "redCards": 0,
-      "mv": 6.21,
-      "fm": 6.6
+      "mv": 6,
+      "fm": 6.1
     },
-    "aiForecast": "Perno della trequarti atalantina garantisce titolarità e ottimi assist; da attaccante al fanta è un terzo slot ideale e continuo pur mancando di killer instinct."
+    "aiForecast": "Titolare affidabile sulla corsia sinistra del Bologna, garantisce continuità di rendimento e costanti"
   },
   "fcit_5559": {
     "lastYearStats": {
@@ -576,19 +563,6 @@
     },
     "aiForecast": "Capitano e punto fermo del"
   },
-  "fcit_5877": {
-    "lastYearStats": {
-      "appearances": 28,
-      "starterAppearances": 18,
-      "goals": 1,
-      "assists": 1,
-      "yellowCards": 6,
-      "redCards": 0,
-      "mv": 6.12,
-      "fm": 6.16
-    },
-    "aiForecast": "Jolly prezioso sia come braccetto che come vice-Dimarco: ottimo 4°-5° slot per completare il reparto, assicura regolarità di voto ma bonus limitati."
-  },
   "fcit_6274": {
     "lastYearStats": {
       "appearances": 10,
@@ -602,18 +576,42 @@
     },
     "aiForecast": "Riserva nelle rotazioni di centrocampo dell'Inter con minutaggio ridotto, profilo da ultimo slot a 1 credito per completare il reparto senza troppe pretese di bonus regolari."
   },
-  "fcit_536": {
+  "fcit_152": {
     "lastYearStats": {
-      "appearances": 33,
-      "starterAppearances": 25,
-      "goals": 2,
-      "assists": 5,
-      "yellowCards": 4,
+      "appearances": 30,
+      "starterAppearances": 22,
+      "goals": 6,
+      "assists": 2,
+      "yellowCards": 3,
       "redCards": 0,
-      "mv": 6.09,
-      "fm": 6.36
+      "mv": 6.25,
+      "fm": 6.8
     },
-    "aiForecast": "Titolare affidabile sulla fascia destra e prezioso rifinitore da 3° slot a centrocampo, con ottima regolarità di voto anche se meno esplosivo in zona gol."
+    "aiForecast": "Mezzala di qualità e inserimento, garanzia di presenze e bonus costanti ma soggetta al turnover nerazzurro: ottimo 3° o 4° slot per il vostro centrocampo."
+  },
+  "fcit_5685": {
+    "lastYearStats": {
+      "appearances": 29,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 5.64,
+      "fm": 5.55
+    }
+  },
+  "fcit_5620": {
+    "lastYearStats": {
+      "appearances": 22,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 5.91,
+      "fm": 5.8
+    }
   },
   "fcit_779": {
     "lastYearStats": {
@@ -627,6 +625,135 @@
       "fm": 6.22
     },
     "aiForecast": "Pilastro e leader della Roma con titolarità quasi assoluta: porta pochissimi bonus ma garantisce presenze costanti e rendimento affidabile, perfetto come 5°-6° slot a basso costo."
+  },
+  "fcit_2766": {
+    "lastYearStats": {
+      "appearances": 31,
+      "starterAppearances": 28,
+      "goals": 5,
+      "assists": 5,
+      "yellowCards": 8,
+      "redCards": 0,
+      "mv": 6.26,
+      "fm": 6.77
+    },
+    "aiForecast": "Riscattato e al centro del progetto tecnico friulano, è un 2°-3° slot d'attacco listato centrocampista da bonus costante con buona titolarità ma qualche malus di troppo."
+  },
+  "fcit_5995": {
+    "lastYearStats": {
+      "appearances": 31,
+      "starterAppearances": 26,
+      "goals": 3,
+      "assists": 5,
+      "yellowCards": 4,
+      "redCards": 0,
+      "mv": 6.21,
+      "fm": 6.6
+    },
+    "aiForecast": "Perno della trequarti atalantina garantisce titolarità e ottimi assist; da attaccante al fanta è un terzo slot ideale e continuo pur mancando di killer instinct."
+  },
+  "fcit_133": {
+    "lastYearStats": {
+      "appearances": 18,
+      "starterAppearances": 18,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 1,
+      "redCards": 1,
+      "mv": 6.19,
+      "fm": 5.28,
+      "goalsConceded": 15
+    },
+    "aiForecast": "Portiere titolare affidabile ma soggetto a rotazioni con Ravaglia per gli impegni europei; all'asta è da acquistare rigorosamente in coppia."
+  },
+  "fcit_1933": {
+    "lastYearStats": {
+      "appearances": 34,
+      "starterAppearances": 0,
+      "goals": 7,
+      "assists": 2,
+      "yellowCards": 7,
+      "redCards": 0,
+      "mv": 6.04,
+      "fm": 6.62
+    }
+  },
+  "fcit_5877": {
+    "lastYearStats": {
+      "appearances": 28,
+      "starterAppearances": 18,
+      "goals": 1,
+      "assists": 1,
+      "yellowCards": 6,
+      "redCards": 0,
+      "mv": 6.12,
+      "fm": 6.16
+    },
+    "aiForecast": "Jolly prezioso sia come braccetto che come vice-Dimarco: ottimo 4°-5° slot per completare il reparto, assicura regolarità di voto ma bonus limitati."
+  },
+  "fcit_7070": {
+    "lastYearStats": {
+      "appearances": 28,
+      "starterAppearances": 21,
+      "goals": 2,
+      "assists": 2,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 6.07,
+      "fm": 6.27
+    },
+    "aiForecast": "Centrocampista duttile e prezioso nelle rotazioni dell'Inter: ottimo come 5°-6° slot a pochi crediti, garantisce minutaggio regolare, sufficienze costanti e qualche sporadico bonus da inserimento [1.1.5, 1.1.6, 2.2.2, 3"
+  },
+  "fcit_6669": {
+    "lastYearStats": {
+      "appearances": 27,
+      "starterAppearances": 10,
+      "goals": 5,
+      "assists": 4,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 6.15,
+      "fm": 6.83
+    },
+    "aiForecast": "Prima alternativa d'attacco e co-titolare con Chivu: ottimo 3° o 4° slot al fantacalcio, garantisce voto con continuità e bonus pesanti anche a gara in corso [1.2.3, 1.2.6,"
+  },
+  "fcit_5504": {
+    "lastYearStats": {
+      "appearances": 33,
+      "starterAppearances": 0,
+      "goals": 3,
+      "assists": 1,
+      "yellowCards": 4,
+      "redCards": 0,
+      "mv": 6.05,
+      "fm": 6.29
+    }
+  },
+  "fcit_5833": {
+    "lastYearStats": {
+      "appearances": 31,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 3,
+      "redCards": 1,
+      "mv": 6.03,
+      "fm": 5.95
+    },
+    "aiForecast": "Passato al Milan per fare il titolare con Amorim, è un centrale affidabile da modificatore ma occhio ai malus e ai lievi problemi fisici."
+  },
+  "fcit_5589": {
+    "lastYearStats": {
+      "appearances": 29,
+      "starterAppearances": 28,
+      "goals": 2,
+      "assists": 3,
+      "yellowCards": 2,
+      "redCards": 0,
+      "mv": 6.26,
+      "fm": 6.53
+    },
+    "aiForecast": "Titolare inamovibile nella mediana giallorossa, garantisce ottima media voto e costanza di rendimento, ma ha bonus limitati: profilo ideale come terzo o quarto slot di centrocampo."
   },
   "fcit_309": {
     "lastYearStats": {
@@ -664,19 +791,31 @@
     },
     "aiForecast": "Nuovo arrivo in prestito dal Real Madrid, porta grande classe sulla trequarti di Grosso: scommessa di lusso all'asta estiva, ottimo jolly d'attacco da ruotare a centrocampo."
   },
-  "fcit_133": {
+  "fcit_6618": {
     "lastYearStats": {
-      "appearances": 18,
-      "starterAppearances": 18,
+      "appearances": 0,
+      "starterAppearances": 0,
       "goals": 0,
       "assists": 0,
-      "yellowCards": 1,
-      "redCards": 1,
-      "mv": 6.19,
-      "fm": 5.28,
-      "goalsConceded": 15
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 0,
+      "fm": 0
+    }
+  },
+  "fcit_6966": {
+    "lastYearStats": {
+      "appearances": 38,
+      "starterAppearances": 38,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 6.07,
+      "fm": 5.37,
+      "goalsConceded": 29
     },
-    "aiForecast": "Portiere titolare affidabile ma soggetto a rotazioni con Ravaglia per gli impegni europei; all'asta è da acquistare rigorosamente in coppia."
+    "aiForecast": "Titolare inamovibile e reduce da un'ottima stagione con 19 clean sheet, è una certezza assoluta all'asta per il modificatore di difesa."
   },
   "fcit_7414": {
     "lastYearStats": {
@@ -689,67 +828,42 @@
     },
     "aiForecast": "Nuovo acquisto del Como di Fabregas: terzino sinistro di spinta dal grande potenziale, si giocherà il posto ed è un'ottima scommessa low cost per completare il reparto. <Doc id=\"1.1.3\" /> <Doc id=\"1.2."
   },
-  "fcit_7070": {
+  "fcit_6531": {
     "lastYearStats": {
-      "appearances": 28,
-      "starterAppearances": 21,
-      "goals": 2,
-      "assists": 2,
-      "yellowCards": 5,
+      "appearances": 1,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 1,
       "redCards": 0,
-      "mv": 6.07,
-      "fm": 6.27
+      "mv": 5.5,
+      "fm": 5
     },
-    "aiForecast": "Centrocampista duttile e prezioso nelle rotazioni dell'Inter: ottimo come 5°-6° slot a pochi crediti, garantisce minutaggio regolare, sufficienze costanti e qualche sporadico bonus da inserimento [1.1.5, 1.1.6, 2.2.2, 3"
+    "aiForecast": "Terzino di grande spinta arrivato in prestito dal Bournemouth: si giocherà il posto sulle fasce viola garantendo dinamismo e propensione offensiva, ma occhio ai cartellini; ottimo come scommessa da ultimi slot."
   },
-  "fcit_5685": {
+  "fcit_6884": {
     "lastYearStats": {
-      "appearances": 29,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 5.64,
-      "fm": 5.55
-    }
-  },
-  "fcit_5620": {
-    "lastYearStats": {
-      "appearances": 22,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 5.91,
-      "fm": 5.8
-    }
-  },
-  "fcit_5504": {
-    "lastYearStats": {
-      "appearances": 33,
-      "starterAppearances": 0,
+      "appearances": 30,
+      "starterAppearances": 27,
       "goals": 3,
-      "assists": 1,
-      "yellowCards": 4,
+      "assists": 5,
+      "yellowCards": 3,
       "redCards": 0,
-      "mv": 6.05,
-      "fm": 6.29
-    }
+      "mv": 6.28,
+      "fm": 6.7
+    },
+    "aiForecast": "Esterno d'attacco listato centrocampista: titolare e garanzia di bonus leggeri (assist e dribbling), perfetto come 2°-3° slot a cifre contenute per non risentire del turnover juventino."
   },
-  "fcit_5833": {
+  "fcit_5951": {
     "lastYearStats": {
-      "appearances": 31,
+      "appearances": 0,
       "starterAppearances": 0,
       "goals": 0,
       "assists": 0,
-      "yellowCards": 3,
-      "redCards": 1,
-      "mv": 6.03,
-      "fm": 5.95
+      "yellowCards": 0,
+      "redCards": 0
     },
-    "aiForecast": "Passato al Milan per fare il titolare con Amorim, è un centrale affidabile da modificatore ma occhio ai malus e ai lievi problemi fisici."
+    "aiForecast": "Tornato alla Juventus a titolo definitivo: parte dietro nelle gerarchie dell attacco ma e un jolly prezioso a gara in corso da prendere come 4 slot a prezzo contenuto."
   },
   "fcit_6397": {
     "lastYearStats": {
@@ -774,72 +888,6 @@
       "fm": 6.41
     },
     "aiForecast": "Titolare affidabile nella retroguardia giallorossa e pericoloso sui piazzati, occhio ai troppi cartellini: ottimo profilo da quarto o quinto slot low cost."
-  },
-  "fcit_5589": {
-    "lastYearStats": {
-      "appearances": 29,
-      "starterAppearances": 28,
-      "goals": 2,
-      "assists": 3,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 6.26,
-      "fm": 6.53
-    },
-    "aiForecast": "Titolare inamovibile nella mediana giallorossa, garantisce ottima media voto e costanza di rendimento, ma ha bonus limitati: profilo ideale come terzo o quarto slot di centrocampo."
-  },
-  "fcit_2766": {
-    "lastYearStats": {
-      "appearances": 31,
-      "starterAppearances": 28,
-      "goals": 5,
-      "assists": 5,
-      "yellowCards": 8,
-      "redCards": 0,
-      "mv": 6.26,
-      "fm": 6.77
-    },
-    "aiForecast": "Riscattato e al centro del progetto tecnico friulano, è un 2°-3° slot d'attacco listato centrocampista da bonus costante con buona titolarità ma qualche malus di troppo."
-  },
-  "fcit_6966": {
-    "lastYearStats": {
-      "appearances": 38,
-      "starterAppearances": 38,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 6.07,
-      "fm": 5.37,
-      "goalsConceded": 29
-    },
-    "aiForecast": "Titolare inamovibile e reduce da un'ottima stagione con 19 clean sheet, è una certezza assoluta all'asta per il modificatore di difesa."
-  },
-  "fcit_7120": {
-    "lastYearStats": {
-      "appearances": 14,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 2,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 6.04,
-      "fm": 6.32
-    }
-  },
-  "fcit_5841": {
-    "lastYearStats": {
-      "appearances": 38,
-      "starterAppearances": 38,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 6.26,
-      "fm": 5.45,
-      "goalsConceded": 31
-    },
-    "aiForecast": "Titolare inamovibile e certezza assoluta tra i pali della Roma: top di reparto all'asta, garantisce ottima media voto e molti clean sheet."
   },
   "fcit_6572": {
     "lastYearStats": {
@@ -878,16 +926,16 @@
       "fm": 6.15
     }
   },
-  "fcit_6618": {
+  "fcit_4479": {
     "lastYearStats": {
-      "appearances": 0,
+      "appearances": 28,
       "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
+      "goals": 1,
+      "assists": 3,
+      "yellowCards": 3,
       "redCards": 0,
-      "mv": 0,
-      "fm": 0
+      "mv": 5.8,
+      "fm": 5.96
     }
   },
   "fcit_4436": {
@@ -903,80 +951,6 @@
     },
     "aiForecast": "Esterno d attacco con ottimo minutaggio ma poca freddezza sotto porta: perfetto per l asta come 4°-5° slot a centrocampo per garantire presenze continue e bonus sporadici."
   },
-  "fcit_4870": {
-    "lastYearStats": {
-      "appearances": 38,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 1,
-      "yellowCards": 4,
-      "redCards": 0,
-      "mv": 5.83,
-      "fm": 5.88
-    }
-  },
-  "fcit_6531": {
-    "lastYearStats": {
-      "appearances": 1,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 1,
-      "redCards": 0,
-      "mv": 5.5,
-      "fm": 5
-    },
-    "aiForecast": "Terzino di grande spinta arrivato in prestito dal Bournemouth: si giocherà il posto sulle fasce viola garantendo dinamismo e propensione offensiva, ma occhio ai cartellini; ottimo come scommessa da ultimi slot."
-  },
-  "fcit_1933": {
-    "lastYearStats": {
-      "appearances": 34,
-      "starterAppearances": 0,
-      "goals": 7,
-      "assists": 2,
-      "yellowCards": 7,
-      "redCards": 0,
-      "mv": 6.04,
-      "fm": 6.62
-    }
-  },
-  "fcit_6917": {
-    "lastYearStats": {
-      "appearances": 21,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 5.98,
-      "fm": 5.9
-    }
-  },
-  "fcit_6669": {
-    "lastYearStats": {
-      "appearances": 27,
-      "starterAppearances": 10,
-      "goals": 5,
-      "assists": 4,
-      "yellowCards": 1,
-      "redCards": 0,
-      "mv": 6.15,
-      "fm": 6.83
-    },
-    "aiForecast": "Prima alternativa d'attacco e co-titolare con Chivu: ottimo 3° o 4° slot al fantacalcio, garantisce voto con continuità e bonus pesanti anche a gara in corso [1.2.3, 1.2.6,"
-  },
-  "fcit_5761": {
-    "lastYearStats": {
-      "appearances": 12,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 1,
-      "redCards": 0,
-      "mv": 5.96,
-      "fm": 5.96
-    }
-  },
   "fcit_7436": {
     "lastYearStats": {
       "appearances": 0,
@@ -988,16 +962,17 @@
     },
     "aiForecast": "Nuovo acquisto estivo dal Salisburgo, giovane talento di grande prospettiva ma parte dietro nelle gerarchie: scommessa da ultimi slot all'asta con potenziale a gara in corso."
   },
-  "fcit_5951": {
+  "fcit_6629": {
     "lastYearStats": {
-      "appearances": 0,
+      "appearances": 21,
       "starterAppearances": 0,
-      "goals": 0,
+      "goals": 1,
       "assists": 0,
       "yellowCards": 0,
-      "redCards": 0
-    },
-    "aiForecast": "Tornato alla Juventus a titolo definitivo: parte dietro nelle gerarchie dell attacco ma e un jolly prezioso a gara in corso da prendere come 4 slot a prezzo contenuto."
+      "redCards": 0,
+      "mv": 5.69,
+      "fm": 5.83
+    }
   },
   "fcit_4312": {
     "lastYearStats": {
@@ -1012,6 +987,18 @@
       "goalsConceded": 35
     },
     "aiForecast": "Top di reparto indiscusso e leader del Milan, garantisce voti eccellenti e rigori parati: profilo di prima fascia da acquistare all'asta per blindare la porta."
+  },
+  "fcit_7120": {
+    "lastYearStats": {
+      "appearances": 14,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 2,
+      "yellowCards": 2,
+      "redCards": 0,
+      "mv": 6.04,
+      "fm": 6.32
+    }
   },
   "fcit_6060": {
     "lastYearStats": {
@@ -1038,29 +1025,6 @@
       "fm": 5.87
     }
   },
-  "fcit_4998": {
-    "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0
-    },
-    "aiForecast": "Nel 3-4-2-1 di Gasperini agirà da quinto di spinta titolare a destra: profilo ideale per bonus tra assist e inserimenti, ottimo 2° slot all'asta."
-  },
-  "fcit_4479": {
-    "lastYearStats": {
-      "appearances": 28,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 3,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 5.8,
-      "fm": 5.96
-    }
-  },
   "fcit_2137": {
     "lastYearStats": {
       "appearances": 22,
@@ -1073,6 +1037,32 @@
       "fm": 7.55
     },
     "aiForecast": "Centravanti di riferimento per Sarri: ha superato i problemi fisici ed è un 1°/2° slot da doppia cifra certa con potenziale da 15+ gol, da acquistare come perno d'attacco con ottima copertura al fantacalcio."
+  },
+  "fcit_4360": {
+    "lastYearStats": {
+      "appearances": 38,
+      "starterAppearances": 38,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 2,
+      "redCards": 0,
+      "mv": 6.29,
+      "fm": 4.87,
+      "goalsConceded": 53
+    },
+    "aiForecast": "Titolare inamovibile dei sardi e profilo interessante per il modificatore difesa: subisce qualche gol di troppo ma garantisce rendimento costante. Ottimo secondo slot da incrociare bene all'asta."
+  },
+  "fcit_4870": {
+    "lastYearStats": {
+      "appearances": 38,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 1,
+      "yellowCards": 4,
+      "redCards": 0,
+      "mv": 5.83,
+      "fm": 5.88
+    }
   },
   "fcit_7374": {
     "lastYearStats": {
@@ -1099,6 +1089,18 @@
     },
     "aiForecast": "Esterno rapido e di grande talento, al fantacalcio resta una scommessa da ultimi slot: garantisce buon minutaggio con Fabregas ma deve migliorare la concretezza sotto porta."
   },
+  "fcit_6917": {
+    "lastYearStats": {
+      "appearances": 21,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 5.98,
+      "fm": 5.9
+    }
+  },
   "fcit_4973": {
     "lastYearStats": {
       "appearances": 34,
@@ -1112,18 +1114,17 @@
     },
     "aiForecast": "Centrocampista duttile e con buon vizio"
   },
-  "fcit_6884": {
+  "fcit_5761": {
     "lastYearStats": {
-      "appearances": 30,
-      "starterAppearances": 27,
-      "goals": 3,
-      "assists": 5,
-      "yellowCards": 3,
+      "appearances": 12,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 1,
       "redCards": 0,
-      "mv": 6.28,
-      "fm": 6.7
-    },
-    "aiForecast": "Esterno d'attacco listato centrocampista: titolare e garanzia di bonus leggeri (assist e dribbling), perfetto come 2°-3° slot a cifre contenute per non risentire del turnover juventino."
+      "mv": 5.96,
+      "fm": 5.96
+    }
   },
   "fcit_7012": {
     "lastYearStats": {
@@ -1147,6 +1148,18 @@
       "redCards": 0,
       "mv": 5.72,
       "fm": 5.72
+    }
+  },
+  "fcit_6191": {
+    "lastYearStats": {
+      "appearances": 11,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 2,
+      "yellowCards": 1,
+      "redCards": 1,
+      "mv": 5.77,
+      "fm": 5.82
     }
   },
   "fcit_2606": {
@@ -1188,6 +1201,32 @@
       "goalsConceded": 24
     }
   },
+  "fcit_5131": {
+    "lastYearStats": {
+      "appearances": 13,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 0,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 6.08,
+      "fm": 6.27
+    }
+  },
+  "fcit_5841": {
+    "lastYearStats": {
+      "appearances": 38,
+      "starterAppearances": 38,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 6.26,
+      "fm": 5.45,
+      "goalsConceded": 31
+    },
+    "aiForecast": "Titolare inamovibile e certezza assoluta tra i pali della Roma: top di reparto all'asta, garantisce ottima media voto e molti clean sheet."
+  },
   "fcit_6190": {
     "lastYearStats": {
       "appearances": 22,
@@ -1212,18 +1251,16 @@
       "fm": 5.96
     }
   },
-  "fcit_531": {
+  "fcit_4998": {
     "lastYearStats": {
-      "appearances": 26,
-      "starterAppearances": 24,
-      "goals": 8,
-      "assists": 4,
-      "yellowCards": 2,
-      "redCards": 1,
-      "mv": 6.31,
-      "fm": 7.19
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0
     },
-    "aiForecast": "Leader tecnico e rigorista del Sassuolo: garantisce gol e assist con regolarità, confermandosi un secondo slot alto d'attacco molto affidabile all'asta se integro"
+    "aiForecast": "Nel 3-4-2-1 di Gasperini agirà da quinto di spinta titolare a destra: profilo ideale per bonus tra assist e inserimenti, ottimo 2° slot all'asta."
   },
   "fcit_7220": {
     "lastYearStats": {
@@ -1262,20 +1299,6 @@
     },
     "aiForecast": "Capitano e punto fermo del Bologna, cerca riscatto dopo un'annata opaca: ottimo 3°/4° slot a costi contenuti, garantisce titolarità e potenziale da bonus."
   },
-  "fcit_4360": {
-    "lastYearStats": {
-      "appearances": 38,
-      "starterAppearances": 38,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 6.29,
-      "fm": 4.87,
-      "goalsConceded": 53
-    },
-    "aiForecast": "Titolare inamovibile dei sardi e profilo interessante per il modificatore difesa: subisce qualche gol di troppo ma garantisce rendimento costante. Ottimo secondo slot da incrociare bene all'asta."
-  },
   "fcit_2097": {
     "lastYearStats": {
       "appearances": 26,
@@ -1288,18 +1311,17 @@
       "fm": 6.77
     }
   },
-  "fcit_5823": {
+  "fcit_5998": {
     "lastYearStats": {
-      "appearances": 17,
-      "starterAppearances": 5,
-      "goals": 1,
+      "appearances": 29,
+      "starterAppearances": 0,
+      "goals": 0,
       "assists": 2,
       "yellowCards": 2,
       "redCards": 0,
-      "mv": 6.15,
-      "fm": 6.38
-    },
-    "aiForecast": "Confermato al Genoa e fedelissimo di De Rossi, agirà da trequartista: ottimo 4° slot al fantacalcio, atteso a un salto di qualità sui bonus se la tenuta fisica regge."
+      "mv": 5.76,
+      "fm": 5.79
+    }
   },
   "fcit_6217": {
     "lastYearStats": {
@@ -1314,28 +1336,29 @@
     },
     "aiForecast": "Sempre più centrale nelle rotazioni difensive dell'Inter, garantisce buona continuità e vizietto del gol sui calci piazzati: un ottimo 3° slot all'asta per completare il reparto difensivo."
   },
-  "fcit_6191": {
+  "fcit_4751": {
     "lastYearStats": {
-      "appearances": 11,
+      "appearances": 32,
+      "starterAppearances": 31,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 6,
+      "redCards": 1,
+      "mv": 5.97,
+      "fm": 5.88
+    },
+    "aiForecast": "Perno difensivo del Milan e titolare affidabile: garantisce regolarità di voto e buon rendimento al fantacalcio, ma occhio ai cartellini. Ottimo profilo per completare il reparto come secondo o terzo slot difensivo."
+  },
+  "fcit_7203": {
+    "lastYearStats": {
+      "appearances": 12,
       "starterAppearances": 0,
       "goals": 0,
-      "assists": 2,
-      "yellowCards": 1,
-      "redCards": 1,
-      "mv": 5.77,
-      "fm": 5.82
-    }
-  },
-  "fcit_5131": {
-    "lastYearStats": {
-      "appearances": 13,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 0,
-      "yellowCards": 1,
+      "assists": 1,
+      "yellowCards": 0,
       "redCards": 0,
-      "mv": 6.08,
-      "fm": 6.27
+      "mv": 5.71,
+      "fm": 5.79
     }
   },
   "fcit_4287": {
@@ -1351,18 +1374,29 @@
     },
     "aiForecast": "Regista intoccabile del Napoli e certezza di rendimento: pochi bonus e rari malus, perfetto come regolarista da 5-6 slot per completare la mediana a costi contenuti."
   },
-  "fcit_4317": {
+  "fcit_531": {
     "lastYearStats": {
-      "appearances": 31,
-      "starterAppearances": 31,
-      "goals": 3,
-      "assists": 1,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 6.08,
-      "fm": 6.32
+      "appearances": 26,
+      "starterAppearances": 24,
+      "goals": 8,
+      "assists": 4,
+      "yellowCards": 2,
+      "redCards": 1,
+      "mv": 6.31,
+      "fm": 7.19
     },
-    "aiForecast": "Perno della retro"
+    "aiForecast": "Leader tecnico e rigorista del Sassuolo: garantisce gol e assist con regolarità, confermandosi un secondo slot alto d'attacco molto affidabile all'asta se integro"
+  },
+  "fcit_7484": {
+    "lastYearStats": {
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    "aiForecast": "Acquisto record e nuovo centravanti titolare del Venezia: attaccante fisico e generoso, ottimo 3°-4° slot d'attacco all'asta per garantire"
   },
   "fcit_6727": {
     "lastYearStats": {
@@ -1375,45 +1409,18 @@
     },
     "aiForecast": "Nu"
   },
-  "fcit_4431": {
+  "fcit_4359": {
     "lastYearStats": {
-      "appearances": 37,
-      "starterAppearances": 37,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
+      "appearances": 27,
+      "starterAppearances": 16,
+      "goals": 4,
+      "assists": 1,
+      "yellowCards": 1,
       "redCards": 0,
-      "mv": 6.36,
-      "fm": 5.58,
-      "goalsConceded": 35
+      "mv": 5.78,
+      "fm": 6.24
     },
-    "aiForecast": "Titolare inamovibile dell'Atalanta e certezza assoluta da primo slot: ottimo per il modificatore difesa grazie a medie-voto elevate e affidabilità tra i pali."
-  },
-  "fcit_5036": {
-    "lastYearStats": {
-      "appearances": 28,
-      "starterAppearances": 17,
-      "goals": 2,
-      "assists": 4,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 6.11,
-      "fm": 6.41
-    },
-    "aiForecast": "Perno della manovra di Fàbregas con ottima visione di gioco e doti da rifinitore: garantisce voto costante e assist, ideale come 4° o 5° slot a cifre contenute per completare il reparto."
-  },
-  "fcit_6678": {
-    "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 0,
-      "fm": 0
-    },
-    "aiForecast": "Nuovo acquisto di grande prospettiva per Fabregas ma chiuso sulla trequarti: scommessa da ultimissimi slot a 1 credito o da leghe numerose."
+    "aiForecast": "Passato al Bologna per rilanciarsi, si alternerà al centro dell'attacco: profilo da 4°-5° slot all'asta, buon rinforzo da ruotare nelle partite casalinghe."
   },
   "fcit_6020": {
     "lastYearStats": {
@@ -1427,6 +1434,19 @@
       "fm": 5.91
     }
   },
+  "fcit_5823": {
+    "lastYearStats": {
+      "appearances": 17,
+      "starterAppearances": 5,
+      "goals": 1,
+      "assists": 2,
+      "yellowCards": 2,
+      "redCards": 0,
+      "mv": 6.15,
+      "fm": 6.38
+    },
+    "aiForecast": "Confermato al Genoa e fedelissimo di De Rossi, agirà da trequartista: ottimo 4° slot al fantacalcio, atteso a un salto di qualità sui bonus se la tenuta fisica regge."
+  },
   "fcit_2832": {
     "lastYearStats": {
       "appearances": 13,
@@ -1437,18 +1457,6 @@
       "redCards": 0,
       "mv": 6.19,
       "fm": 7.15
-    }
-  },
-  "fcit_6629": {
-    "lastYearStats": {
-      "appearances": 21,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 5.69,
-      "fm": 5.83
     }
   },
   "fcit_5500": {
@@ -1477,29 +1485,39 @@
     },
     "aiForecast": "Perno della difesa salentina e pericoloso sui piazzati, è un titolare affidabile ma occhio a cartellini e sirene di mercato estive."
   },
-  "fcit_4751": {
+  "fcit_7001": {
     "lastYearStats": {
-      "appearances": 32,
-      "starterAppearances": 31,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 6,
-      "redCards": 1,
-      "mv": 5.97,
-      "fm": 5.88
-    },
-    "aiForecast": "Perno difensivo del Milan e titolare affidabile: garantisce regolarità di voto e buon rendimento al fantacalcio, ma occhio ai cartellini. Ottimo profilo per completare il reparto come secondo o terzo slot difensivo."
+      "appearances": 17,
+      "starterAppearances": 0,
+      "goals": 2,
+      "assists": 0,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 5.82,
+      "fm": 6.09
+    }
   },
-  "fcit_7203": {
+  "fcit_5022": {
     "lastYearStats": {
-      "appearances": 12,
+      "appearances": 34,
+      "starterAppearances": 33,
+      "goals": 5,
+      "assists": 0,
+      "yellowCards": 4,
+      "redCards": 0,
+      "mv": 6.24,
+      "fm": 6.62
+    },
+    "aiForecast": "Perno titolare della difesa rossonera e letale sui piazzati aerei: profilo da primo o secondo slot difensivo, ottimo per il modificatore e garanzia"
+  },
+  "fcit_2741": {
+    "lastYearStats": {
+      "appearances": 0,
       "starterAppearances": 0,
       "goals": 0,
-      "assists": 1,
+      "assists": 0,
       "yellowCards": 0,
-      "redCards": 0,
-      "mv": 5.71,
-      "fm": 5.79
+      "redCards": 0
     }
   },
   "fcit_4409": {
@@ -1538,6 +1556,19 @@
       "fm": 5.95
     }
   },
+  "fcit_4317": {
+    "lastYearStats": {
+      "appearances": 31,
+      "starterAppearances": 31,
+      "goals": 3,
+      "assists": 1,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 6.08,
+      "fm": 6.32
+    },
+    "aiForecast": "Perno della retro"
+  },
   "fcit_6677": {
     "lastYearStats": {
       "appearances": 4,
@@ -1550,29 +1581,6 @@
       "fm": 6.88
     }
   },
-  "fcit_7036": {
-    "lastYearStats": {
-      "appearances": 3,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 6.17,
-      "fm": 6.17
-    }
-  },
-  "fcit_7484": {
-    "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0
-    },
-    "aiForecast": "Acquisto record e nuovo centravanti titolare del Venezia: attaccante fisico e generoso, ottimo 3°-4° slot d'attacco all'asta per garantire"
-  },
   "fcit_5336": {
     "lastYearStats": {
       "appearances": 27,
@@ -1584,6 +1592,20 @@
       "mv": 5.96,
       "fm": 6.26
     }
+  },
+  "fcit_4431": {
+    "lastYearStats": {
+      "appearances": 37,
+      "starterAppearances": 37,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 6.36,
+      "fm": 5.58,
+      "goalsConceded": 35
+    },
+    "aiForecast": "Titolare inamovibile dell'Atalanta e certezza assoluta da primo slot: ottimo per il modificatore difesa grazie a medie-voto elevate e affidabilità tra i pali."
   },
   "fcit_5119": {
     "lastYearStats": {
@@ -1611,6 +1633,32 @@
     },
     "aiForecast": "Ottimo jolly offensivo nell'Atalanta: garantisce presenze, voti positivi e bonus sporadici tra rotazioni e maglie da titolare, ideale come 4° slot d'attacco a prezzo contenuto."
   },
+  "fcit_5036": {
+    "lastYearStats": {
+      "appearances": 28,
+      "starterAppearances": 17,
+      "goals": 2,
+      "assists": 4,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 6.11,
+      "fm": 6.41
+    },
+    "aiForecast": "Perno della manovra di Fàbregas con ottima visione di gioco e doti da rifinitore: garantisce voto costante e assist, ideale come 4° o 5° slot a cifre contenute per completare il reparto."
+  },
+  "fcit_6678": {
+    "lastYearStats": {
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 0,
+      "fm": 0
+    },
+    "aiForecast": "Nuovo acquisto di grande prospettiva per Fabregas ma chiuso sulla trequarti: scommessa da ultimissimi slot a 1 credito o da leghe numerose."
+  },
   "fcit_6206": {
     "lastYearStats": {
       "appearances": 22,
@@ -1621,18 +1669,6 @@
       "redCards": 0,
       "mv": 5.8,
       "fm": 6.05
-    }
-  },
-  "fcit_5998": {
-    "lastYearStats": {
-      "appearances": 29,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 2,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 5.76,
-      "fm": 5.79
     }
   },
   "fcit_2120": {
@@ -1648,19 +1684,6 @@
     },
     "aiForecast": "Perno intoccabile della difesa dell'Inter e top di reparto: garanzia di ottimi voti per il modificatore e assist ricorrenti, da prendere come primo slot difensivo all'asta senza esitazioni."
   },
-  "fcit_6434": {
-    "lastYearStats": {
-      "appearances": 35,
-      "starterAppearances": 33,
-      "goals": 10,
-      "assists": 6,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 6.39,
-      "fm": 7.3
-    },
-    "aiForecast": "Perno inamovibile dell'attacco bianconero: garanzia di titolarità, bonus continui e voti alti, è un top di reparto da primo slot per l'asta."
-  },
   "fcit_5672": {
     "aiForecast": "Riscattato ma reduce da una stagione deludente e con forte concorrenza: da trattare come scommessa low-cost da ultimi slot a prezzo di saldo.",
     "lastYearStats": {
@@ -1674,43 +1697,18 @@
       "fm": 5.86
     }
   },
-  "fcit_7001": {
+  "fcit_2816": {
     "lastYearStats": {
-      "appearances": 17,
-      "starterAppearances": 0,
+      "appearances": 26,
+      "starterAppearances": 26,
       "goals": 2,
-      "assists": 0,
-      "yellowCards": 3,
+      "assists": 1,
+      "yellowCards": 1,
       "redCards": 0,
-      "mv": 5.82,
-      "fm": 6.09
-    }
-  },
-  "fcit_5022": {
-    "lastYearStats": {
-      "appearances": 34,
-      "starterAppearances": 33,
-      "goals": 5,
-      "assists": 0,
-      "yellowCards": 4,
-      "redCards": 0,
-      "mv": 6.24,
-      "fm": 6.62
+      "mv": 6.08,
+      "fm": 6.33
     },
-    "aiForecast": "Perno titolare della difesa rossonera e letale sui piazzati aerei: profilo da primo o secondo slot difensivo, ottimo per il modificatore e garanzia"
-  },
-  "fcit_7223": {
-    "lastYearStats": {
-      "appearances": 8,
-      "starterAppearances": 8,
-      "goals": 1,
-      "assists": 0,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 6.25,
-      "fm": 6.5
-    },
-    "aiForecast": "Jolly offensivo in crescita nelle rotazioni del Napoli, ideale come scommessa a pochi crediti per gli ultimi slot a centrocampo ma non garantisce titolarità fissa."
+    "aiForecast": "Capitano e punto fermo della fascia destra, garantisce titolarità assoluta, ottima media voto e qualche bonus; profilo affidabile da 2° o 3° slot in difesa."
   },
   "fcit_2531": {
     "lastYearStats": {
@@ -1736,6 +1734,31 @@
       "fm": 5.76
     }
   },
+  "fcit_7036": {
+    "lastYearStats": {
+      "appearances": 3,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 6.17,
+      "fm": 6.17
+    }
+  },
+  "fcit_5844": {
+    "lastYearStats": {
+      "appearances": 31,
+      "starterAppearances": 27,
+      "goals": 4,
+      "assists": 3,
+      "yellowCards": 9,
+      "redCards": 0,
+      "mv": 6.15,
+      "fm": 6.48
+    },
+    "aiForecast": "Titolare cardine e incursore prezioso nel centrocampo del Sassuolo: garantisce ottimo minutaggio, inserimenti e bonus leggeri, ma occhio ai troppi cartellini gialli. Da 4°-5° slot in leghe a 8-10."
+  },
   "fcit_7347": {
     "lastYearStats": {
       "appearances": 14,
@@ -1760,19 +1783,6 @@
       "mv": 5.71,
       "fm": 5.79
     }
-  },
-  "fcit_5637": {
-    "lastYearStats": {
-      "appearances": 30,
-      "starterAppearances": 27,
-      "goals": 10,
-      "assists": 4,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 6.32,
-      "fm": 7.37
-    },
-    "aiForecast": "Rinnovato fino al 2031 e confermato centravanti titolare dell'Udinese dopo la doppia cifra: è un ottimo secondo o terzo slot per l'attacco, ideale per chi cerca titolarità garantita e continuità nei bonus."
   },
   "fcit_6537": {
     "lastYearStats": {
@@ -1849,19 +1859,6 @@
     },
     "aiForecast": "Alternativa affidabile per le corsie esterne del Bologna; profilo low-cost da ultimi slot per completare il reparto difensivo e garantire un discreto numero di presenze a voto."
   },
-  "fcit_6151": {
-    "lastYearStats": {
-      "appearances": 36,
-      "starterAppearances": 36,
-      "goals": 3,
-      "assists": 4,
-      "yellowCards": 8,
-      "redCards": 0,
-      "mv": 6.22,
-      "fm": 6.47
-    },
-    "aiForecast": "Perno intoccabile della mediana del Como, garantisce titolarita e rendimento costante con qualche bonus sporadico: ideale come 4"
-  },
   "fcit_5800": {
     "lastYearStats": {
       "appearances": 32,
@@ -1926,6 +1923,19 @@
     },
     "aiForecast": "Titolare inamovibile della difesa bianconera e duttile sia da centrale che terzino: ottimo 3°/4° slot per mod difesa, garantisce continuità e bonus saltuari."
   },
+  "fcit_6434": {
+    "lastYearStats": {
+      "appearances": 35,
+      "starterAppearances": 33,
+      "goals": 10,
+      "assists": 6,
+      "yellowCards": 2,
+      "redCards": 0,
+      "mv": 6.39,
+      "fm": 7.3
+    },
+    "aiForecast": "Perno inamovibile dell'attacco bianconero: garanzia di titolarità, bonus continui e voti alti, è un top di reparto da primo slot per l'asta."
+  },
   "fcit_7313": {
     "lastYearStats": {
       "appearances": 7,
@@ -1939,6 +1949,18 @@
     },
     "aiForecast": "Chiuso nelle gerarchie offensive e al centro di voci di mercato, rischia scarso minutaggio: valutatelo solo come scommessa low-cost da ultimissimo slot a 1 credito se dovesse rimanere."
   },
+  "fcit_5295": {
+    "lastYearStats": {
+      "appearances": 16,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 0,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 5.94,
+      "fm": 6.09
+    }
+  },
   "fcit_4856": {
     "lastYearStats": {
       "appearances": 1,
@@ -1951,40 +1973,30 @@
       "fm": 5.5
     }
   },
-  "fcit_7238": {
+  "fcit_6593": {
     "lastYearStats": {
-      "appearances": 1,
+      "appearances": 23,
       "starterAppearances": 0,
       "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 6,
-      "fm": 6
-    }
-  },
-  "fcit_2741": {
-    "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0
-    }
-  },
-  "fcit_2816": {
-    "lastYearStats": {
-      "appearances": 26,
-      "starterAppearances": 26,
-      "goals": 2,
       "assists": 1,
-      "yellowCards": 1,
+      "yellowCards": 2,
       "redCards": 0,
-      "mv": 6.08,
-      "fm": 6.33
+      "mv": 5.8,
+      "fm": 5.8
+    }
+  },
+  "fcit_7223": {
+    "lastYearStats": {
+      "appearances": 8,
+      "starterAppearances": 8,
+      "goals": 1,
+      "assists": 0,
+      "yellowCards": 2,
+      "redCards": 0,
+      "mv": 6.25,
+      "fm": 6.5
     },
-    "aiForecast": "Capitano e punto fermo della fascia destra, garantisce titolarità assoluta, ottima media voto e qualche bonus; profilo affidabile da 2° o 3° slot in difesa."
+    "aiForecast": "Jolly offensivo in crescita nelle rotazioni del Napoli, ideale come scommessa a pochi crediti per gli ultimi slot a centrocampo ma non garantisce titolarità fissa."
   },
   "fcit_7342": {
     "lastYearStats": {
@@ -2011,6 +2023,19 @@
     },
     "aiForecast": "Pilastro della difesa giallorossa e pericoloso sui piazzati: ottimo 2°-3° slot al fantacalcio, titolarità certa e bonus aerei, ma occhio ai consueti cartellini."
   },
+  "fcit_5735": {
+    "lastYearStats": {
+      "appearances": 21,
+      "starterAppearances": 11,
+      "goals": 2,
+      "assists": 4,
+      "yellowCards": 4,
+      "redCards": 0,
+      "mv": 6.14,
+      "fm": 6.52
+    },
+    "aiForecast": "Jolly offensivo di talento ma discontinuo: da prendere come scommessa a pochi crediti per gli ultimi slot, utile da ruotare nelle gare casalinghe abbordabili."
+  },
   "fcit_6495": {
     "lastYearStats": {
       "appearances": 24,
@@ -2021,6 +2046,18 @@
       "redCards": 0,
       "mv": 5.75,
       "fm": 5.75
+    }
+  },
+  "fcit_6170": {
+    "lastYearStats": {
+      "appearances": 27,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 5.87,
+      "fm": 5.81
     }
   },
   "fcit_5687": {
@@ -2036,6 +2073,19 @@
     },
     "aiForecast": "Perno della trequarti granata e rigorista affidabile, garantisce titolarità e bonus costanti: ottimo 2°-3° slot di centrocampo."
   },
+  "fcit_5637": {
+    "lastYearStats": {
+      "appearances": 30,
+      "starterAppearances": 27,
+      "goals": 10,
+      "assists": 4,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 6.32,
+      "fm": 7.37
+    },
+    "aiForecast": "Rinnovato fino al 2031 e confermato centravanti titolare dell'Udinese dopo la doppia cifra: è un ottimo secondo o terzo slot per l'attacco, ideale per chi cerca titolarità garantita e continuità nei bonus."
+  },
   "fcit_5674": {
     "lastYearStats": {
       "appearances": 23,
@@ -2048,6 +2098,43 @@
       "fm": 6.43
     },
     "aiForecast": "Passato al Venezia per fare il titolare fisso e leader della mediana: profilo low-cost da ultimi slot, garantisce presenze, qualche bonus sporadico e calci piazzati."
+  },
+  "fcit_5850": {
+    "lastYearStats": {
+      "appearances": 10,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 2,
+      "redCards": 0,
+      "mv": 5.75,
+      "fm": 5.75
+    }
+  },
+  "fcit_2525": {
+    "lastYearStats": {
+      "appearances": 5,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 6,
+      "fm": 6
+    }
+  },
+  "fcit_2765": {
+    "lastYearStats": {
+      "appearances": 22,
+      "starterAppearances": 16,
+      "goals": 5,
+      "assists": 1,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 5.91,
+      "fm": 6.61
+    },
+    "aiForecast": "Jolly offensivo duttile del Bologna che garantisce buon minutaggio e qualche bonus pesante; ottimo da 4°-5° slot a costi contenuti."
   },
   "fcit_6643": {
     "lastYearStats": {
@@ -2062,6 +2149,18 @@
     },
     "aiForecast": "Spazio ridotto e concorrenza elevata: con le voci di mercato e l'arrivo di Dovbyk resta una scommessa da ultimi slot al fantacalcio, utile solo a prezzo di saldo."
   },
+  "fcit_6893": {
+    "lastYearStats": {
+      "appearances": 29,
+      "starterAppearances": 0,
+      "goals": 4,
+      "assists": 1,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 6.12,
+      "fm": 6.52
+    }
+  },
   "fcit_6867": {
     "lastYearStats": {
       "appearances": 26,
@@ -2073,6 +2172,19 @@
       "mv": 6.06,
       "fm": 6.23
     }
+  },
+  "fcit_6151": {
+    "lastYearStats": {
+      "appearances": 36,
+      "starterAppearances": 36,
+      "goals": 3,
+      "assists": 4,
+      "yellowCards": 8,
+      "redCards": 0,
+      "mv": 6.22,
+      "fm": 6.47
+    },
+    "aiForecast": "Perno intoccabile della mediana del Como, garantisce titolarita e rendimento costante con qualche bonus sporadico: ideale come 4"
   },
   "fcit_6908": {
     "lastYearStats": {
@@ -2086,19 +2198,6 @@
       "fm": 6.88
     },
     "aiForecast": "Passato alla Fiorentina dopo un'ottima annata a Udine: mezzala di inserimento e fisicità, ottimo 4°-5° slot con buon minutaggio e bonus in canna."
-  },
-  "fcit_4359": {
-    "lastYearStats": {
-      "appearances": 27,
-      "starterAppearances": 16,
-      "goals": 4,
-      "assists": 1,
-      "yellowCards": 1,
-      "redCards": 0,
-      "mv": 5.78,
-      "fm": 6.24
-    },
-    "aiForecast": "Passato al Bologna per rilanciarsi, si alternerà al centro dell'attacco: profilo da 4°-5° slot all'asta, buon rinforzo da ruotare nelle partite casalinghe."
   },
   "fcit_7332": {
     "lastYearStats": {
@@ -2127,19 +2226,6 @@
     },
     "aiForecast": "Titolare della corsia destra del Genoa, garantisce continuità e buona propensione offensiva: ottimo difensore da rotazione fissa al fantacalcio, acquistabile a costi contenuti con potenziale da bonus leggeri."
   },
-  "fcit_5791": {
-    "lastYearStats": {
-      "appearances": 36,
-      "starterAppearances": 35,
-      "goals": 1,
-      "assists": 0,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 5.96,
-      "fm": 5.97
-    },
-    "aiForecast": "Titolare inamovibile e certezza di rendimento a centrocampo, garantisce voti costanti e recuperi palla ma pochissimi bonus pesanti: ottimo per completare il reparto a basso costo."
-  },
   "fcit_5116": {
     "lastYearStats": {
       "appearances": 5,
@@ -2153,18 +2239,6 @@
       "goalsConceded": 4
     },
     "aiForecast": "Secondo portiere affidabile ma chiuso da Sommer, da acquistare solo in coppia con lo svizzero per completare il blocco Inter a cifre contenute."
-  },
-  "fcit_4911": {
-    "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 0,
-      "fm": 0
-    }
   },
   "fcit_5544": {
     "lastYearStats": {
@@ -2190,43 +2264,28 @@
     },
     "aiForecast": "Nuovo acquisto e titolare nella Lazio di Gattuso, forte nel gioco aereo e con vizio del gol: profilo molto interessante da 4°-5° slot per completare la difesa all'asta."
   },
-  "fcit_2134": {
+  "fcit_4459": {
     "lastYearStats": {
-      "appearances": 38,
-      "starterAppearances": 38,
+      "appearances": 11,
+      "starterAppearances": 0,
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "yellowCards": 2,
-      "redCards": 0,
-      "mv": 6.41,
-      "fm": 5.22,
-      "goalsConceded": 50
-    },
-    "aiForecast": "Titolare inamovibile ed eccellente pararigori; ottimo portiere low-cost da alternare tramite griglia, garanzia di rendimento per il modificatore."
+      "redCards": 1,
+      "mv": 5.73,
+      "fm": 5.64
+    }
   },
-  "fcit_4502": {
+  "fcit_5029": {
     "lastYearStats": {
-      "appearances": 37,
+      "appearances": 0,
       "starterAppearances": 0,
       "goals": 0,
-      "assists": 3,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 5.95,
-      "fm": 5.99
-    }
-  },
-  "fcit_5457": {
-    "lastYearStats": {
-      "appearances": 21,
-      "starterAppearances": 0,
-      "goals": 1,
       "assists": 0,
-      "yellowCards": 3,
-      "redCards": 1,
-      "mv": 5.69,
-      "fm": 5.71
-    }
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    "aiForecast": "Nuovo acquisto del Lecce per l'attacco: profilo fisico e veloce ma da rodare in Serie A, prendetelo come scommessa low cost da ultimi slot per completare il reparto."
   },
   "fcit_5739": {
     "lastYearStats": {
@@ -2253,16 +2312,16 @@
     },
     "aiForecast": "Jolly duttile e affidabile per Allegri: garantisce titolarità e buoni voti ma non molti bonus pesanti, perfetto come 4°-5° slot di centrocampo."
   },
-  "fcit_5295": {
+  "fcit_7238": {
     "lastYearStats": {
-      "appearances": 16,
+      "appearances": 1,
       "starterAppearances": 0,
-      "goals": 1,
+      "goals": 0,
       "assists": 0,
-      "yellowCards": 1,
+      "yellowCards": 0,
       "redCards": 0,
-      "mv": 5.94,
-      "fm": 6.09
+      "mv": 6,
+      "fm": 6
     }
   },
   "fcit_5427": {
@@ -2275,6 +2334,18 @@
       "redCards": 0,
       "mv": 5.98,
       "fm": 6.17
+    }
+  },
+  "fcit_5481": {
+    "lastYearStats": {
+      "appearances": 9,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 0,
+      "redCards": 1,
+      "mv": 5.94,
+      "fm": 5.94
     }
   },
   "fcit_4220": {
@@ -2303,19 +2374,6 @@
     },
     "aiForecast": "Titolare affidabile sulla corsia mancina del Parma: garantisce regolarità di voto e qualche assist ma ha scarso appeal da bonus pesante; ottimo come 5°-6° slot di copertura a pochi crediti."
   },
-  "fcit_5844": {
-    "lastYearStats": {
-      "appearances": 31,
-      "starterAppearances": 27,
-      "goals": 4,
-      "assists": 3,
-      "yellowCards": 9,
-      "redCards": 0,
-      "mv": 6.15,
-      "fm": 6.48
-    },
-    "aiForecast": "Titolare cardine e incursore prezioso nel centrocampo del Sassuolo: garantisce ottimo minutaggio, inserimenti e bonus leggeri, ma occhio ai troppi cartellini gialli. Da 4°-5° slot in leghe a 8-10."
-  },
   "fcit_6642": {
     "lastYearStats": {
       "appearances": 35,
@@ -2328,18 +2386,6 @@
       "fm": 5.91
     },
     "aiForecast": "Titolare inamovibile della difesa granata, garantisce continuità di rendimento e pochissimi malus: ottimo profilo low cost da 4° o 5° slot per completare il reparto."
-  },
-  "fcit_6170": {
-    "lastYearStats": {
-      "appearances": 27,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 5.87,
-      "fm": 5.81
-    }
   },
   "fcit_6680": {
     "lastYearStats": {
@@ -2354,16 +2400,16 @@
     },
     "aiForecast": "Titolare inamovibile e capitano dell'Udinese, garantisce voto sicuro quasi a ogni turno ma porta pochissimi bonus: perfetto come regolarista da ultimi slot a 1 credito per completare il reparto senza svenarsi."
   },
-  "fcit_5850": {
+  "fcit_7272": {
     "lastYearStats": {
-      "appearances": 10,
+      "appearances": 13,
       "starterAppearances": 0,
-      "goals": 0,
-      "assists": 1,
+      "goals": 1,
+      "assists": 0,
       "yellowCards": 2,
       "redCards": 0,
-      "mv": 5.75,
-      "fm": 5.75
+      "mv": 5.77,
+      "fm": 5.92
     }
   },
   "fcit_787": {
@@ -2415,18 +2461,6 @@
     },
     "aiForecast": "Passato al Bologna per rilanciarsi dopo una stagione condizionata da infortuni; centravanti titolare con ottimo potenziale da bonus, profilo ideale da secondo slot pieno in leghe a 8 o 10 partecipanti."
   },
-  "fcit_6893": {
-    "lastYearStats": {
-      "appearances": 29,
-      "starterAppearances": 0,
-      "goals": 4,
-      "assists": 1,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 6.12,
-      "fm": 6.52
-    }
-  },
   "fcit_4465": {
     "lastYearStats": {
       "appearances": 33,
@@ -2440,29 +2474,80 @@
     },
     "aiForecast": "Regista di qualità nella Fiorentina di Grosso, garantisce continuità di voto e qualche bonus leggero: buon 4°-5° slot a costi contenuti."
   },
-  "fcit_5750": {
+  "fcit_5791": {
     "lastYearStats": {
-      "appearances": 30,
-      "starterAppearances": 30,
-      "goals": 5,
+      "appearances": 36,
+      "starterAppearances": 35,
+      "goals": 1,
       "assists": 0,
-      "yellowCards": 7,
+      "yellowCards": 5,
       "redCards": 0,
-      "mv": 6.13,
-      "fm": 6.52
+      "mv": 5.96,
+      "fm": 5.97
     },
-    "aiForecast": "Perno della retroguardia del Genoa e letale sui piazzati, è un titolare affidabile da modificatore e da 3°-4° slot per la tua difesa."
+    "aiForecast": "Titolare inamovibile e certezza di rendimento a centrocampo, garantisce voti costanti e recuperi palla ma pochissimi bonus pesanti: ottimo per completare il reparto a basso costo."
   },
-  "fcit_6593": {
+  "fcit_2814": {
     "lastYearStats": {
-      "appearances": 23,
+      "appearances": 27,
       "starterAppearances": 0,
       "goals": 0,
-      "assists": 1,
+      "assists": 0,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 6.26,
+      "fm": 5.35,
+      "goalsConceded": 27
+    }
+  },
+  "fcit_4911": {
+    "lastYearStats": {
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 0,
+      "fm": 0
+    }
+  },
+  "fcit_2134": {
+    "lastYearStats": {
+      "appearances": 38,
+      "starterAppearances": 38,
+      "goals": 0,
+      "assists": 0,
       "yellowCards": 2,
       "redCards": 0,
-      "mv": 5.8,
-      "fm": 5.8
+      "mv": 6.41,
+      "fm": 5.22,
+      "goalsConceded": 50
+    },
+    "aiForecast": "Titolare inamovibile ed eccellente pararigori; ottimo portiere low-cost da alternare tramite griglia, garanzia di rendimento per il modificatore."
+  },
+  "fcit_4502": {
+    "lastYearStats": {
+      "appearances": 37,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 3,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 5.95,
+      "fm": 5.99
+    }
+  },
+  "fcit_5457": {
+    "lastYearStats": {
+      "appearances": 21,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 0,
+      "yellowCards": 3,
+      "redCards": 1,
+      "mv": 5.69,
+      "fm": 5.71
     }
   },
   "fcit_5878": {
@@ -2475,20 +2560,6 @@
       "redCards": 0
     },
     "aiForecast": "Rientrato al Monza dopo l'annata in B, resta un centrocampista offensivo di grande qualità tecnica: scommessa low-cost da 4°-5° slot, garantisce titolarità e bonus sporadici sui piazzati."
-  },
-  "fcit_572": {
-    "lastYearStats": {
-      "appearances": 11,
-      "starterAppearances": 11,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 1,
-      "redCards": 0,
-      "mv": 6.23,
-      "fm": 5.18,
-      "goalsConceded": 12
-    },
-    "aiForecast": "In costante ballottaggio dopo un"
   },
   "fcit_6641": {
     "lastYearStats": {
@@ -2528,31 +2599,17 @@
       "fm": 6.06
     }
   },
-  "fcit_610": {
+  "fcit_7260": {
     "lastYearStats": {
-      "appearances": 0,
+      "appearances": 9,
       "starterAppearances": 0,
       "goals": 0,
       "assists": 0,
-      "yellowCards": 0,
+      "yellowCards": 3,
       "redCards": 0,
-      "mv": 0,
-      "fm": 0,
-      "goalsConceded": 0
+      "mv": 5.94,
+      "fm": 5.78
     }
-  },
-  "fcit_5735": {
-    "lastYearStats": {
-      "appearances": 21,
-      "starterAppearances": 11,
-      "goals": 2,
-      "assists": 4,
-      "yellowCards": 4,
-      "redCards": 0,
-      "mv": 6.14,
-      "fm": 6.52
-    },
-    "aiForecast": "Jolly offensivo di talento ma discontinuo: da prendere come scommessa a pochi crediti per gli ultimi slot, utile da ruotare nelle gare casalinghe abbordabili."
   },
   "fcit_5010": {
     "lastYearStats": {
@@ -2606,30 +2663,17 @@
     },
     "aiForecast": "Nuovo perno difensivo di Fabregas al Como: titolar"
   },
-  "fcit_6047": {
+  "fcit_7146": {
     "lastYearStats": {
-      "appearances": 26,
+      "appearances": 30,
       "starterAppearances": 0,
-      "goals": 2,
+      "goals": 1,
       "assists": 0,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 5.83,
-      "fm": 5.96
+      "yellowCards": 4,
+      "redCards": 1,
+      "mv": 5.82,
+      "fm": 5.82
     }
-  },
-  "fcit_5526": {
-    "lastYearStats": {
-      "appearances": 24,
-      "starterAppearances": 0,
-      "goals": 3,
-      "assists": 1,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 6.06,
-      "fm": 6.44
-    },
-    "aiForecast": "Perno della difesa e prezioso sui piazzati: investimento di primo piano tra i difensori, titolare affidabile e da bonus regolare."
   },
   "fcit_6916": {
     "lastYearStats": {
@@ -2668,29 +2712,28 @@
     },
     "aiForecast": "Centrocampista da rotazione e frequente inserimento: perfetto 4°-5° slot che garantisce voto quasi sempre e bonus pesanti anche da subentrato."
   },
-  "fcit_2765": {
+  "fcit_6895": {
     "lastYearStats": {
-      "appearances": 22,
-      "starterAppearances": 16,
-      "goals": 5,
-      "assists": 1,
-      "yellowCards": 1,
-      "redCards": 0,
-      "mv": 5.91,
-      "fm": 6.61
-    },
-    "aiForecast": "Jolly offensivo duttile del Bologna che garantisce buon minutaggio e qualche bonus pesante; ottimo da 4°-5° slot a costi contenuti."
-  },
-  "fcit_7274": {
-    "lastYearStats": {
-      "appearances": 22,
+      "appearances": 12,
       "starterAppearances": 0,
       "goals": 0,
-      "assists": 1,
-      "yellowCards": 6,
+      "assists": 3,
+      "yellowCards": 1,
       "redCards": 0,
-      "mv": 5.77,
-      "fm": 5.68
+      "mv": 5.83,
+      "fm": 6.04
+    }
+  },
+  "fcit_6815": {
+    "lastYearStats": {
+      "appearances": 24,
+      "starterAppearances": 0,
+      "goals": 2,
+      "assists": 1,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 5.92,
+      "fm": 6.15
     }
   },
   "fcit_7175": {
@@ -2705,29 +2748,18 @@
       "fm": 6
     }
   },
-  "fcit_7464": {
+  "fcit_5750": {
     "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
+      "appearances": 30,
+      "starterAppearances": 30,
+      "goals": 5,
       "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0
-    },
-    "aiForecast": "Colpo record per la mediana viola: titolare di qualità e quantità nel centrocampo di Grosso, ottimo per garantire regolarità di voto ma dal limitato apporto di bonus fantacalcistici."
-  },
-  "fcit_2814": {
-    "lastYearStats": {
-      "appearances": 27,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 1,
+      "yellowCards": 7,
       "redCards": 0,
-      "mv": 6.26,
-      "fm": 5.35,
-      "goalsConceded": 27
-    }
+      "mv": 6.13,
+      "fm": 6.52
+    },
+    "aiForecast": "Perno della retroguardia del Genoa e letale sui piazzati, è un titolare affidabile da modificatore e da 3°-4° slot per la tua difesa."
   },
   "fcit_2514": {
     "lastYearStats": {
@@ -2828,18 +2860,6 @@
     },
     "aiForecast": "Leader difensivo e titolare fisso della retroguardia laziale: profilo affidabile da voto costante, ideale come 3°-4° slot per completare il reparto ma con bonus quasi nulli."
   },
-  "fcit_7240": {
-    "lastYearStats": {
-      "appearances": 19,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 0,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 5.68,
-      "fm": 5.76
-    }
-  },
   "fcit_7008": {
     "lastYearStats": {
       "appearances": 15,
@@ -2851,6 +2871,20 @@
       "mv": 5.5,
       "fm": 5.53
     }
+  },
+  "fcit_572": {
+    "lastYearStats": {
+      "appearances": 11,
+      "starterAppearances": 11,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 6.23,
+      "fm": 5.18,
+      "goalsConceded": 12
+    },
+    "aiForecast": "In costante ballottaggio dopo un"
   },
   "fcit_1852": {
     "lastYearStats": {
@@ -2864,18 +2898,6 @@
       "fm": 6.55
     },
     "aiForecast": "Rinnovato fino al 2028, resta prezioso per duttilità e bonus ma alternandosi a sinistra: buon 4°/5° slot difensivo da pochi crediti."
-  },
-  "fcit_5481": {
-    "lastYearStats": {
-      "appearances": 9,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 0,
-      "redCards": 1,
-      "mv": 5.94,
-      "fm": 5.94
-    }
   },
   "fcit_7351": {
     "lastYearStats": {
@@ -2916,16 +2938,70 @@
     },
     "aiForecast": "Capitano e punto fermo della retroguardia del Parma, garantisce titolarità quasi assoluta e qualche bonus a sorpresa; ottimo come 4°-5° slot per completare il reparto difensivo all'asta a prezzi contenuti."
   },
-  "fcit_7260": {
+  "fcit_610": {
     "lastYearStats": {
-      "appearances": 9,
+      "appearances": 0,
       "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 0,
+      "fm": 0,
+      "goalsConceded": 0
+    }
+  },
+  "fcit_4236": {
+    "lastYearStats": {
+      "appearances": 32,
+      "starterAppearances": 32,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 4,
+      "redCards": 0,
+      "mv": 6.08,
+      "fm": 4.77,
+      "goalsConceded": 43
+    },
+    "aiForecast": "Titolare affidabile tra i pali del Sassuolo con ottima media voto ma occhio ai malus dei gol subiti, da prendere come secondo o terzo slot low-cost."
+  },
+  "fcit_6672": {
+    "lastYearStats": {
+      "appearances": 35,
+      "starterAppearances": 35,
       "goals": 0,
       "assists": 0,
       "yellowCards": 3,
       "redCards": 0,
       "mv": 5.94,
-      "fm": 5.78
+      "fm": 5.9
+    },
+    "aiForecast": "Perno della retroguardia del Sassuolo e titolare inamovibile, offre regolarità e pochi malus ma pochissimi bonus: profilo ideale a pochi crediti come quarto o quinto slot per completare la difesa."
+  },
+  "fcit_6462": {
+    "lastYearStats": {
+      "appearances": 30,
+      "starterAppearances": 30,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 1,
+      "redCards": 1,
+      "mv": 6.07,
+      "fm": 5.08,
+      "goalsConceded": 32
+    },
+    "aiForecast": "Titolare indiscusso dell'Udinese e profilo affidabile per il modificatore di difesa: ideale da acquistare a cifre contenute per completare una solida alternanza casalinga nella griglia portieri."
+  },
+  "fcit_6925": {
+    "lastYearStats": {
+      "appearances": 4,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 5.5,
+      "fm": 5.5
     }
   },
   "fcit_6956": {
@@ -2954,29 +3030,30 @@
     },
     "aiForecast": "Arriva a Parma per ril"
   },
-  "fcit_7146": {
+  "fcit_6047": {
     "lastYearStats": {
-      "appearances": 30,
+      "appearances": 26,
       "starterAppearances": 0,
-      "goals": 1,
+      "goals": 2,
       "assists": 0,
-      "yellowCards": 4,
-      "redCards": 1,
-      "mv": 5.82,
-      "fm": 5.82
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 5.83,
+      "fm": 5.96
     }
   },
-  "fcit_2525": {
+  "fcit_5526": {
     "lastYearStats": {
-      "appearances": 5,
+      "appearances": 24,
       "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
+      "goals": 3,
+      "assists": 1,
+      "yellowCards": 2,
       "redCards": 0,
-      "mv": 6,
-      "fm": 6
-    }
+      "mv": 6.06,
+      "fm": 6.44
+    },
+    "aiForecast": "Perno della difesa e prezioso sui piazzati: investimento di primo piano tra i difensori, titolare affidabile e da bonus regolare."
   },
   "fcit_2640": {
     "lastYearStats": {
@@ -2990,18 +3067,17 @@
       "fm": 5.94
     }
   },
-  "fcit_554": {
+  "fcit_6024": {
     "lastYearStats": {
-      "appearances": 35,
-      "starterAppearances": 30,
-      "goals": 3,
-      "assists": 1,
+      "appearances": 18,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 0,
       "yellowCards": 3,
       "redCards": 0,
-      "mv": 6.06,
-      "fm": 6.3
-    },
-    "aiForecast": "Esterno di grande affidabilità nel gioco della Dea: quasi sempre titolare, garantisce rendimento costante e bonus sporadici tra gol e assist. Ottimo per il 2°-3° slot di difesa."
+      "mv": 5.69,
+      "fm": 5.78
+    }
   },
   "fcit_6042": {
     "lastYearStats": {
@@ -3015,16 +3091,16 @@
       "fm": 5.89
     }
   },
-  "fcit_6895": {
+  "fcit_7274": {
     "lastYearStats": {
-      "appearances": 12,
+      "appearances": 22,
       "starterAppearances": 0,
       "goals": 0,
-      "assists": 3,
-      "yellowCards": 1,
+      "assists": 1,
+      "yellowCards": 6,
       "redCards": 0,
-      "mv": 5.83,
-      "fm": 6.04
+      "mv": 5.77,
+      "fm": 5.68
     }
   },
   "fcit_7268": {
@@ -3039,18 +3115,17 @@
       "fm": 5.72
     }
   },
-  "fcit_5701": {
+  "fcit_1871": {
     "lastYearStats": {
-      "appearances": 34,
-      "starterAppearances": 33,
+      "appearances": 20,
+      "starterAppearances": 0,
       "goals": 0,
-      "assists": 3,
-      "yellowCards": 8,
-      "redCards": 1,
-      "mv": 5.88,
-      "fm": 5.82
-    },
-    "aiForecast": "Titolare affidabile nella difesa del Cagliari: garantisce continuità e qualche assist da fermo, ma i troppi cartellini ne limitano l'appeal. Ottimo come 6°-7° slot low-cost per completare il reparto."
+      "assists": 1,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 5.98,
+      "fm": 5.95
+    }
   },
   "fcit_6010": {
     "lastYearStats": {
@@ -3065,45 +3140,6 @@
     },
     "aiForecast": "Passato in prestito al Cagliari per rilanciarsi dopo l'annata opaca a Firenze: da prendere come scommessa low-cost per gli ultimi slot a centrocampo, garantirà minutaggio e inserimenti offensivi."
   },
-  "fcit_7301": {
-    "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 0,
-      "fm": 0,
-      "goalsConceded": 0
-    }
-  },
-  "fcit_6815": {
-    "lastYearStats": {
-      "appearances": 24,
-      "starterAppearances": 0,
-      "goals": 2,
-      "assists": 1,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 5.92,
-      "fm": 6.15
-    }
-  },
-  "fcit_2521": {
-    "lastYearStats": {
-      "appearances": 37,
-      "starterAppearances": 37,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 6.24,
-      "fm": 5,
-      "goalsConceded": 49
-    },
-    "aiForecast": "Titolare inamovibile e leader della Fiorentina: portiere affidabile per il modificatore grazie a ottimi voti, da prendere come prima scelta o in alternanza."
-  },
   "fcit_5603": {
     "lastYearStats": {
       "appearances": 35,
@@ -3115,6 +3151,17 @@
       "mv": 5.84,
       "fm": 5.67
     }
+  },
+  "fcit_7464": {
+    "lastYearStats": {
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    "aiForecast": "Colpo record per la mediana viola: titolare di qualità e quantità nel centrocampo di Grosso, ottimo per garantire regolarità di voto ma dal limitato apporto di bonus fantacalcistici."
   },
   "fcit_6294": {
     "lastYearStats": {
@@ -3153,18 +3200,6 @@
       "fm": 5.5
     }
   },
-  "fcit_6660": {
-    "lastYearStats": {
-      "appearances": 31,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 4,
-      "redCards": 0,
-      "mv": 5.87,
-      "fm": 5.84
-    }
-  },
   "fcit_5514": {
     "lastYearStats": {
       "appearances": 36,
@@ -3177,19 +3212,6 @@
       "fm": 6.14
     },
     "aiForecast": "Capitano e pilastro inamovibile della difesa del Genoa, offre titolarità certa ed eccellente rendimento costante; ottimo regolarista low-cost per completare il reparto da 3°-4° slot."
-  },
-  "fcit_6164": {
-    "lastYearStats": {
-      "appearances": 31,
-      "starterAppearances": 28,
-      "goals": 5,
-      "assists": 1,
-      "yellowCards": 5,
-      "redCards": 0,
-      "mv": 5.95,
-      "fm": 6.39
-    },
-    "aiForecast": "Titolare affidabile per il Genoa ma con scarso feeling col gol: ideale come 4°/5° slot d'attacco a prezzo contenuto."
   },
   "fcit_827": {
     "lastYearStats": {
@@ -3204,16 +3226,16 @@
     },
     "aiForecast": "Perno della mediana bianconera, garantisce titolarità quasi assoluta e sufficienze costanti ma pochissimi bonus pesanti e rischio cartellini; ideale come 5-6° slot low cost a centrocampo per completare il reparto."
   },
-  "fcit_4459": {
+  "fcit_7240": {
     "lastYearStats": {
-      "appearances": 11,
+      "appearances": 19,
       "starterAppearances": 0,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 2,
-      "redCards": 1,
-      "mv": 5.73,
-      "fm": 5.64
+      "goals": 1,
+      "assists": 0,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 5.68,
+      "fm": 5.76
     }
   },
   "fcit_6990": {
@@ -3228,6 +3250,18 @@
       "fm": 5.69
     }
   },
+  "fcit_7248": {
+    "lastYearStats": {
+      "appearances": 1,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 5.5,
+      "fm": 5.5
+    }
+  },
   "fcit_6015": {
     "lastYearStats": {
       "appearances": 12,
@@ -3239,17 +3273,6 @@
       "mv": 6.17,
       "fm": 6.92
     }
-  },
-  "fcit_5029": {
-    "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0
-    },
-    "aiForecast": "Nuovo acquisto del Lecce per l'attacco: profilo fisico e veloce ma da rodare in Serie A, prendetelo come scommessa low cost da ultimi slot per completare il reparto."
   },
   "fcit_6202": {
     "lastYearStats": {
@@ -3311,33 +3334,6 @@
       "fm": 5.63
     }
   },
-  "fcit_4236": {
-    "lastYearStats": {
-      "appearances": 32,
-      "starterAppearances": 32,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 4,
-      "redCards": 0,
-      "mv": 6.08,
-      "fm": 4.77,
-      "goalsConceded": 43
-    },
-    "aiForecast": "Titolare affidabile tra i pali del Sassuolo con ottima media voto ma occhio ai malus dei gol subiti, da prendere come secondo o terzo slot low-cost."
-  },
-  "fcit_6672": {
-    "lastYearStats": {
-      "appearances": 35,
-      "starterAppearances": 35,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 5.94,
-      "fm": 5.9
-    },
-    "aiForecast": "Perno della retroguardia del Sassuolo e titolare inamovibile, offre regolarità e pochi malus ma pochissimi bonus: profilo ideale a pochi crediti come quarto o quinto slot per completare la difesa."
-  },
   "fcit_6426": {
     "lastYearStats": {
       "appearances": 28,
@@ -3348,32 +3344,6 @@
       "redCards": 0,
       "mv": 5.84,
       "fm": 5.96
-    }
-  },
-  "fcit_6462": {
-    "lastYearStats": {
-      "appearances": 30,
-      "starterAppearances": 30,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 1,
-      "redCards": 1,
-      "mv": 6.07,
-      "fm": 5.08,
-      "goalsConceded": 32
-    },
-    "aiForecast": "Titolare indiscusso dell'Udinese e profilo affidabile per il modificatore di difesa: ideale da acquistare a cifre contenute per completare una solida alternanza casalinga nella griglia portieri."
-  },
-  "fcit_6925": {
-    "lastYearStats": {
-      "appearances": 4,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 5.5,
-      "fm": 5.5
     }
   },
   "fcit_4994": {
@@ -3389,16 +3359,16 @@
     },
     "aiForecast": "Passato all'Udinese, è un esterno duttile e low-cost: utile per garantire voto e presenze nelle rotazioni dei quinti, ottimo come ultimo slot low-cost di difesa."
   },
-  "fcit_7272": {
+  "fcit_6212": {
     "lastYearStats": {
-      "appearances": 13,
+      "appearances": 10,
       "starterAppearances": 0,
-      "goals": 1,
+      "goals": 0,
       "assists": 0,
       "yellowCards": 2,
       "redCards": 0,
-      "mv": 5.77,
-      "fm": 5.92
+      "mv": 5.75,
+      "fm": 5.7
     }
   },
   "fcit_5319": {
@@ -3412,6 +3382,17 @@
       "mv": 5.65,
       "fm": 5.62
     }
+  },
+  "fcit_5946": {
+    "lastYearStats": {
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    "aiForecast": "Nuovo acquisto estivo per la mediana di De Rossi, Sow garantisce esperienza internazionale e titolarita; buon profilo low-cost da rotazione per completare il reparto al fantacalcio."
   },
   "fcit_7154": {
     "lastYearStats": {
@@ -3437,17 +3418,18 @@
       "fm": 5.96
     }
   },
-  "fcit_256": {
+  "fcit_554": {
     "lastYearStats": {
-      "appearances": 21,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 8,
-      "redCards": 1,
-      "mv": 5.86,
-      "fm": 5.62
-    }
+      "appearances": 35,
+      "starterAppearances": 30,
+      "goals": 3,
+      "assists": 1,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 6.06,
+      "fm": 6.3
+    },
+    "aiForecast": "Esterno di grande affidabilità nel gioco della Dea: quasi sempre titolare, garantisce rendimento costante e bonus sporadici tra gol e assist. Ottimo per il 2°-3° slot di difesa."
   },
   "fcit_7219": {
     "lastYearStats": {
@@ -3459,30 +3441,6 @@
       "redCards": 0,
       "mv": 6.09,
       "fm": 6.16
-    }
-  },
-  "fcit_6024": {
-    "lastYearStats": {
-      "appearances": 18,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 0,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 5.69,
-      "fm": 5.78
-    }
-  },
-  "fcit_7326": {
-    "lastYearStats": {
-      "appearances": 6,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 5.5,
-      "fm": 5.33
     }
   },
   "fcit_7212": {
@@ -3497,19 +3455,6 @@
       "fm": 5.8
     }
   },
-  "fcit_4210": {
-    "lastYearStats": {
-      "appearances": 26,
-      "starterAppearances": 26,
-      "goals": 2,
-      "assists": 1,
-      "yellowCards": 3,
-      "redCards": 1,
-      "mv": 6,
-      "fm": 6.17
-    },
-    "aiForecast": "Leader difensivo del Cagliari e pericoloso sui piazzati ma soggetto a cartellini e stop fisici: ottimo per gli ultimi slot a basso costo."
-  },
   "fcit_4461": {
     "lastYearStats": {
       "appearances": 25,
@@ -3522,17 +3467,18 @@
       "fm": 5.98
     }
   },
-  "fcit_1871": {
+  "fcit_5701": {
     "lastYearStats": {
-      "appearances": 20,
-      "starterAppearances": 0,
+      "appearances": 34,
+      "starterAppearances": 33,
       "goals": 0,
-      "assists": 1,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 5.98,
-      "fm": 5.95
-    }
+      "assists": 3,
+      "yellowCards": 8,
+      "redCards": 1,
+      "mv": 5.88,
+      "fm": 5.82
+    },
+    "aiForecast": "Titolare affidabile nella difesa del Cagliari: garantisce continuità e qualche assist da fermo, ma i troppi cartellini ne limitano l'appeal. Ottimo come 6°-7° slot low-cost per completare il reparto."
   },
   "fcit_6424": {
     "lastYearStats": {
@@ -3558,28 +3504,17 @@
       "fm": 6.46
     }
   },
-  "fcit_7014": {
+  "fcit_7301": {
     "lastYearStats": {
-      "appearances": 25,
+      "appearances": 0,
       "starterAppearances": 0,
       "goals": 0,
-      "assists": 1,
-      "yellowCards": 8,
-      "redCards": 0,
-      "mv": 5.96,
-      "fm": 5.84
-    }
-  },
-  "fcit_7127": {
-    "lastYearStats": {
-      "appearances": 12,
-      "starterAppearances": 0,
-      "goals": 3,
       "assists": 0,
-      "yellowCards": 4,
+      "yellowCards": 0,
       "redCards": 0,
-      "mv": 5.96,
-      "fm": 6.54
+      "mv": 0,
+      "fm": 0,
+      "goalsConceded": 0
     }
   },
   "fcit_7129": {
@@ -3607,16 +3542,19 @@
       "fm": 5.21
     }
   },
-  "fcit_5365": {
+  "fcit_2521": {
     "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
+      "appearances": 37,
+      "starterAppearances": 37,
       "goals": 0,
       "assists": 0,
       "yellowCards": 0,
-      "redCards": 0
+      "redCards": 0,
+      "mv": 6.24,
+      "fm": 5,
+      "goalsConceded": 49
     },
-    "aiForecast": "Arrivato in prestito dal Tottenham per guidare la retroguardia viola: ottimo profilo da modificatore e titolare fisso da 3°-4° slot a costi moderati."
+    "aiForecast": "Titolare inamovibile e leader della Fiorentina: portiere affidabile per il modificatore grazie a ottimi voti, da prendere come prima scelta o in alternanza."
   },
   "fcit_7410": {
     "lastYearStats": {
@@ -3629,18 +3567,17 @@
     },
     "aiForecast": "Nuovo acquisto dal Gremio, centrale di prospettiva: parte come alternativa nelle gerarchie di Grosso, scommessa low cost per completare il reparto."
   },
-  "fcit_5885": {
+  "fcit_6660": {
     "lastYearStats": {
-      "appearances": 36,
-      "starterAppearances": 36,
-      "goals": 1,
-      "assists": 2,
-      "yellowCards": 7,
+      "appearances": 31,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 4,
       "redCards": 0,
-      "mv": 5.99,
-      "fm": 6.03
-    },
-    "aiForecast": "Titolare inamovibile a tutta fascia con ottima propensione offensiva: garantisce costanza di rendimento e qualche bonus leggero, profilo ideale da terzo slot in difesa."
+      "mv": 5.87,
+      "fm": 5.84
+    }
   },
   "fcit_2593": {
     "lastYearStats": {
@@ -3666,6 +3603,19 @@
       "fm": 5.67
     }
   },
+  "fcit_6164": {
+    "lastYearStats": {
+      "appearances": 31,
+      "starterAppearances": 28,
+      "goals": 5,
+      "assists": 1,
+      "yellowCards": 5,
+      "redCards": 0,
+      "mv": 5.95,
+      "fm": 6.39
+    },
+    "aiForecast": "Titolare affidabile per il Genoa ma con scarso feeling col gol: ideale come 4°/5° slot d'attacco a prezzo contenuto."
+  },
   "fcit_4923": {
     "lastYearStats": {
       "appearances": 37,
@@ -3689,18 +3639,6 @@
       "redCards": 0,
       "mv": 6.01,
       "fm": 6.07
-    }
-  },
-  "fcit_7248": {
-    "lastYearStats": {
-      "appearances": 1,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 5.5,
-      "fm": 5.5
     }
   },
   "fcit_7322": {
@@ -3753,18 +3691,6 @@
       "fm": 6.06
     }
   },
-  "fcit_5453": {
-    "lastYearStats": {
-      "appearances": 28,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 3,
-      "yellowCards": 3,
-      "redCards": 0,
-      "mv": 6,
-      "fm": 6.18
-    }
-  },
   "fcit_6662": {
     "lastYearStats": {
       "appearances": 17,
@@ -3778,29 +3704,30 @@
       "goalsConceded": 18
     }
   },
-  "fcit_7138": {
+  "fcit_7202": {
     "lastYearStats": {
-      "appearances": 21,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 0,
-      "yellowCards": 3,
-      "redCards": 1,
-      "mv": 5.79,
-      "fm": 5.81
-    }
-  },
-  "fcit_7213": {
-    "lastYearStats": {
-      "appearances": 0,
+      "appearances": 11,
       "starterAppearances": 0,
       "goals": 0,
       "assists": 0,
+      "yellowCards": 3,
+      "redCards": 1,
+      "mv": 5.59,
+      "fm": 5.36
+    }
+  },
+  "fcit_6666": {
+    "lastYearStats": {
+      "appearances": 32,
+      "starterAppearances": 31,
+      "goals": 3,
+      "assists": 1,
       "yellowCards": 0,
       "redCards": 0,
-      "mv": 0,
-      "fm": 0
-    }
+      "mv": 6.17,
+      "fm": 6.48
+    },
+    "aiForecast": "Faro della manovra del Parma e specialista dei piazzati: garantisce titolarità quasi assoluta e ottima media voto, ottimo 3°-4° slot di centrocampo."
   },
   "fcit_7529": {
     "lastYearStats": {
@@ -3825,18 +3752,30 @@
       "fm": 6.1
     }
   },
-  "fcit_608": {
+  "fcit_6218": {
     "lastYearStats": {
-      "appearances": 23,
-      "starterAppearances": 11,
-      "goals": 3,
-      "assists": 1,
-      "yellowCards": 0,
+      "appearances": 18,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 0,
+      "yellowCards": 1,
       "redCards": 0,
-      "mv": 5.83,
-      "fm": 6.13
+      "mv": 5.78,
+      "fm": 5.92
     },
-    "aiForecast": "Non più punto fermo e reduce da un anno con minutaggio ridotto: all'asta prendetelo solo come 4°/5° slot a prezzo di saldo, utile per completare il reparto ma senza aspettarsi la continuità e i bonus di un tempo."
+    "aiForecast": "Passato al Torino per rilanciarsi dopo l'annata opaca a Parma; listato centrocampista è una scommessa low-cost da ultimi slot d'asta ma parte indietro nelle gerarchie sulla trequarti."
+  },
+  "fcit_4263": {
+    "lastYearStats": {
+      "appearances": 28,
+      "starterAppearances": 0,
+      "goals": 3,
+      "assists": 0,
+      "yellowCards": 5,
+      "redCards": 1,
+      "mv": 5.98,
+      "fm": 6.18
+    }
   },
   "fcit_5527": {
     "lastYearStats": {
@@ -3873,17 +3812,6 @@
       "fm": 5.62
     }
   },
-  "fcit_5946": {
-    "lastYearStats": {
-      "appearances": 0,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0
-    },
-    "aiForecast": "Nuovo acquisto estivo per la mediana di De Rossi, Sow garantisce esperienza internazionale e titolarita; buon profilo low-cost da rotazione per completare il reparto al fantacalcio."
-  },
   "fcit_7547": {
     "lastYearStats": {
       "appearances": 0,
@@ -3905,6 +3833,18 @@
       "redCards": 0,
       "mv": 6.06,
       "fm": 6.41
+    }
+  },
+  "fcit_256": {
+    "lastYearStats": {
+      "appearances": 21,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 8,
+      "redCards": 1,
+      "mv": 5.86,
+      "fm": 5.62
     }
   },
   "fcit_4137": {
@@ -3932,6 +3872,18 @@
       "goalsConceded": 1
     }
   },
+  "fcit_7326": {
+    "lastYearStats": {
+      "appearances": 6,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 2,
+      "redCards": 0,
+      "mv": 5.5,
+      "fm": 5.33
+    }
+  },
   "fcit_5678": {
     "lastYearStats": {
       "appearances": 16,
@@ -3956,6 +3908,43 @@
       "fm": 6.12
     }
   },
+  "fcit_4210": {
+    "lastYearStats": {
+      "appearances": 26,
+      "starterAppearances": 26,
+      "goals": 2,
+      "assists": 1,
+      "yellowCards": 3,
+      "redCards": 1,
+      "mv": 6,
+      "fm": 6.17
+    },
+    "aiForecast": "Leader difensivo del Cagliari e pericoloso sui piazzati ma soggetto a cartellini e stop fisici: ottimo per gli ultimi slot a basso costo."
+  },
+  "fcit_7014": {
+    "lastYearStats": {
+      "appearances": 25,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 8,
+      "redCards": 0,
+      "mv": 5.96,
+      "fm": 5.84
+    }
+  },
+  "fcit_7127": {
+    "lastYearStats": {
+      "appearances": 12,
+      "starterAppearances": 0,
+      "goals": 3,
+      "assists": 0,
+      "yellowCards": 4,
+      "redCards": 0,
+      "mv": 5.96,
+      "fm": 6.54
+    }
+  },
   "fcit_7128": {
     "lastYearStats": {
       "appearances": 14,
@@ -3966,6 +3955,42 @@
       "redCards": 0,
       "mv": 5.96,
       "fm": 6.25
+    }
+  },
+  "fcit_5365": {
+    "lastYearStats": {
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    "aiForecast": "Arrivato in prestito dal Tottenham per guidare la retroguardia viola: ottimo profilo da modificatore e titolare fisso da 3°-4° slot a costi moderati."
+  },
+  "fcit_5885": {
+    "lastYearStats": {
+      "appearances": 36,
+      "starterAppearances": 36,
+      "goals": 1,
+      "assists": 2,
+      "yellowCards": 7,
+      "redCards": 0,
+      "mv": 5.99,
+      "fm": 6.03
+    },
+    "aiForecast": "Titolare inamovibile a tutta fascia con ottima propensione offensiva: garantisce costanza di rendimento e qualche bonus leggero, profilo ideale da terzo slot in difesa."
+  },
+  "fcit_6980": {
+    "lastYearStats": {
+      "appearances": 7,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 5.86,
+      "fm": 5.86
     }
   },
   "fcit_4177": {
@@ -3979,19 +4004,6 @@
       "mv": 6.5,
       "fm": 6.5
     }
-  },
-  "fcit_5562": {
-    "lastYearStats": {
-      "appearances": 34,
-      "starterAppearances": 30,
-      "goals": 3,
-      "assists": 2,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 6.1,
-      "fm": 6.4
-    },
-    "aiForecast": "Perno della mediana bianconera e titolare quasi inamovibile: garantisce ottimi voti, fisicità e qualche bonus sporadico, profilo ideale come terzo o quarto slot per dare solidità al reparto."
   },
   "fcit_5813": {
     "lastYearStats": {
@@ -4054,6 +4066,18 @@
       "fm": 5.71
     }
   },
+  "fcit_5453": {
+    "lastYearStats": {
+      "appearances": 28,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 3,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 6,
+      "fm": 6.18
+    }
+  },
   "fcit_4199": {
     "lastYearStats": {
       "appearances": 21,
@@ -4104,18 +4128,6 @@
       "fm": 6
     }
   },
-  "fcit_7202": {
-    "lastYearStats": {
-      "appearances": 11,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 3,
-      "redCards": 1,
-      "mv": 5.59,
-      "fm": 5.36
-    }
-  },
   "fcit_7255": {
     "lastYearStats": {
       "appearances": 28,
@@ -4152,18 +4164,17 @@
       "fm": 6.02
     }
   },
-  "fcit_6666": {
+  "fcit_7138": {
     "lastYearStats": {
-      "appearances": 32,
-      "starterAppearances": 31,
-      "goals": 3,
-      "assists": 1,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 6.17,
-      "fm": 6.48
-    },
-    "aiForecast": "Faro della manovra del Parma e specialista dei piazzati: garantisce titolarità quasi assoluta e ottima media voto, ottimo 3°-4° slot di centrocampo."
+      "appearances": 21,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 0,
+      "yellowCards": 3,
+      "redCards": 1,
+      "mv": 5.79,
+      "fm": 5.81
+    }
   },
   "fcit_7209": {
     "lastYearStats": {
@@ -4175,6 +4186,18 @@
       "redCards": 0,
       "mv": 5.85,
       "fm": 5.95
+    }
+  },
+  "fcit_7213": {
+    "lastYearStats": {
+      "appearances": 0,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 0,
+      "fm": 0
     }
   },
   "fcit_6986": {
@@ -4213,30 +4236,18 @@
       "fm": 5.88
     }
   },
-  "fcit_6218": {
+  "fcit_608": {
     "lastYearStats": {
-      "appearances": 18,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 0,
-      "yellowCards": 1,
-      "redCards": 0,
-      "mv": 5.78,
-      "fm": 5.92
-    },
-    "aiForecast": "Passato al Torino per rilanciarsi dopo l'annata opaca a Parma; listato centrocampista è una scommessa low-cost da ultimi slot d'asta ma parte indietro nelle gerarchie sulla trequarti."
-  },
-  "fcit_4263": {
-    "lastYearStats": {
-      "appearances": 28,
-      "starterAppearances": 0,
+      "appearances": 23,
+      "starterAppearances": 11,
       "goals": 3,
-      "assists": 0,
-      "yellowCards": 5,
-      "redCards": 1,
-      "mv": 5.98,
-      "fm": 6.18
-    }
+      "assists": 1,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 5.83,
+      "fm": 6.13
+    },
+    "aiForecast": "Non più punto fermo e reduce da un anno con minutaggio ridotto: all'asta prendetelo solo come 4°/5° slot a prezzo di saldo, utile per completare il reparto ma senza aspettarsi la continuità e i bonus di un tempo."
   },
   "fcit_6485": {
     "lastYearStats": {
@@ -4250,18 +4261,6 @@
       "fm": 6.23
     },
     "aiForecast": "Passato all'Atalanta dopo l'ottima annata a Udine: pagherà le rotazioni della Dea, ma resta un ottimo 5°-6° slot da modificatore con vizio del gol di testa."
-  },
-  "fcit_5994": {
-    "lastYearStats": {
-      "appearances": 16,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 1,
-      "yellowCards": 4,
-      "redCards": 0,
-      "mv": 5.75,
-      "fm": 5.72
-    }
   },
   "fcit_7161": {
     "lastYearStats": {
@@ -4422,29 +4421,18 @@
       "fm": 5.65
     }
   },
-  "fcit_6980": {
+  "fcit_5562": {
     "lastYearStats": {
-      "appearances": 7,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 5.86,
-      "fm": 5.86
-    }
-  },
-  "fcit_6822": {
-    "lastYearStats": {
-      "appearances": 25,
-      "starterAppearances": 0,
+      "appearances": 34,
+      "starterAppearances": 30,
       "goals": 3,
-      "assists": 0,
-      "yellowCards": 3,
+      "assists": 2,
+      "yellowCards": 2,
       "redCards": 0,
-      "mv": 5.96,
-      "fm": 6.28
-    }
+      "mv": 6.1,
+      "fm": 6.4
+    },
+    "aiForecast": "Perno della mediana bianconera e titolare quasi inamovibile: garantisce ottimi voti, fisicità e qualche bonus sporadico, profilo ideale come terzo o quarto slot per dare solidità al reparto."
   },
   "fcit_2263": {
     "lastYearStats": {
@@ -4568,19 +4556,6 @@
       "fm": 5.9
     }
   },
-  "fcit_6717": {
-    "lastYearStats": {
-      "appearances": 35,
-      "starterAppearances": 33,
-      "goals": 6,
-      "assists": 0,
-      "yellowCards": 3,
-      "redCards": 1,
-      "mv": 6.19,
-      "fm": 6.63
-    },
-    "aiForecast": "Centrocampista di grande inserimento e titolare fisso del Sassuolo, ma il grave infortunio subito al Mondiale ne ritarda il rientro: prendetelo all'asta solo a pochi crediti come scommessa a lungo termine per il girone di ritorno."
-  },
   "fcit_6005": {
     "lastYearStats": {
       "appearances": 17,
@@ -4605,6 +4580,18 @@
       "fm": 5.64
     }
   },
+  "fcit_5994": {
+    "lastYearStats": {
+      "appearances": 16,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 4,
+      "redCards": 0,
+      "mv": 5.75,
+      "fm": 5.72
+    }
+  },
   "fcit_5820": {
     "lastYearStats": {
       "appearances": 25,
@@ -4617,18 +4604,6 @@
       "fm": 5.84
     }
   },
-  "fcit_7312": {
-    "lastYearStats": {
-      "appearances": 5,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "mv": 5.8,
-      "fm": 5.8
-    }
-  },
   "fcit_7208": {
     "lastYearStats": {
       "appearances": 19,
@@ -4639,18 +4614,6 @@
       "redCards": 0,
       "mv": 5.92,
       "fm": 5.95
-    }
-  },
-  "fcit_6212": {
-    "lastYearStats": {
-      "appearances": 10,
-      "starterAppearances": 0,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 2,
-      "redCards": 0,
-      "mv": 5.75,
-      "fm": 5.7
     }
   },
   "fcit_7249": {
@@ -4973,6 +4936,18 @@
       "fm": 5.56
     }
   },
+  "fcit_6822": {
+    "lastYearStats": {
+      "appearances": 25,
+      "starterAppearances": 0,
+      "goals": 3,
+      "assists": 0,
+      "yellowCards": 3,
+      "redCards": 0,
+      "mv": 5.96,
+      "fm": 6.28
+    }
+  },
   "fcit_7337": {
     "lastYearStats": {
       "appearances": 9,
@@ -5282,6 +5257,19 @@
       "fm": 6.5
     }
   },
+  "fcit_6717": {
+    "lastYearStats": {
+      "appearances": 35,
+      "starterAppearances": 33,
+      "goals": 6,
+      "assists": 0,
+      "yellowCards": 3,
+      "redCards": 1,
+      "mv": 6.19,
+      "fm": 6.63
+    },
+    "aiForecast": "Centrocampista di grande inserimento e titolare fisso del Sassuolo, ma il grave infortunio subito al Mondiale ne ritarda il rientro: prendetelo all'asta solo a pochi crediti come scommessa a lungo termine per il girone di ritorno."
+  },
   "fcit_7158": {
     "lastYearStats": {
       "appearances": 6,
@@ -5367,6 +5355,18 @@
       "redCards": 0,
       "mv": 5.83,
       "fm": 5.67
+    }
+  },
+  "fcit_7312": {
+    "lastYearStats": {
+      "appearances": 5,
+      "starterAppearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "mv": 5.8,
+      "fm": 5.8
     }
   },
   "fcit_2127": {
