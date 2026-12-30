@@ -5651,6 +5651,19 @@ export const FANTACALCIO_IT_LISTONE: Player[] = [
     "fvm": 1
   },
   {
+    "id": "fcit_7679",
+    "name": "Abraham P.",
+    "role": "A",
+    "team": "Frosinone",
+    "basePrice": 5,
+    "expectedFantaAvg": 6.1,
+    "expectedGoalsAssists": "N/A",
+    "tier": 3,
+    "notes": "Aggiornato automaticamente da fantacalcio.it",
+    "fairValueBracket": "9-13 FM",
+    "fvm": 11
+  },
+  {
     "id": "fcit_554",
     "name": "Zappacosta",
     "role": "D",
@@ -6006,9 +6019,9 @@ export const FANTACALCIO_IT_LISTONE: Player[] = [
     "role": "A",
     "team": "Lecce",
     "basePrice": 7,
-    "expectedFantaAvg": 6.1,
+    "expectedFantaAvg": 6.6,
     "expectedGoalsAssists": "N/A",
-    "tier": 3,
+    "tier": 2,
     "notes": "Aggiornato automaticamente da fantacalcio.it",
     "fairValueBracket": "3-5 FM",
     "fvm": 4,
