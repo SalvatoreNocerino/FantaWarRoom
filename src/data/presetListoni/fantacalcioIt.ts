@@ -3919,6 +3919,19 @@ export const FANTACALCIO_IT_LISTONE: Player[] = [
     "fvm": 11
   },
   {
+    "id": "fcit_7686",
+    "name": "Andrè",
+    "role": "C",
+    "team": "Napoli",
+    "basePrice": 8,
+    "expectedFantaAvg": 6.6,
+    "expectedGoalsAssists": "N/A",
+    "tier": 2,
+    "notes": "Aggiornato automaticamente da fantacalcio.it",
+    "fairValueBracket": "17-23 FM",
+    "fvm": 20
+  },
+  {
     "id": "fcit_787",
     "name": "Djimsiti",
     "role": "D",

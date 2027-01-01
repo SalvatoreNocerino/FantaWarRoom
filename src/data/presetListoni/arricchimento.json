@@ -4116,6 +4116,18 @@
     },
     "aiForecast": "Jolly offensivo di grande qualita ma condizionato da infortuni e ballottaggi: ideale come 3°-4° slot, spacca-partite letale con bonus improvvisi anche a gara in corso."
   },
+  "fcit_6215": {
+    "lastYearStats": {
+      "appearances": 9,
+      "starterAppearances": 0,
+      "goals": 1,
+      "assists": 0,
+      "yellowCards": 1,
+      "redCards": 0,
+      "mv": 5.72,
+      "fm": 6
+    }
+  },
   "fcit_7255": {
     "lastYearStats": {
       "appearances": 28,
@@ -5455,18 +5467,6 @@
       "mv": 0,
       "fm": 0,
       "goalsConceded": 0
-    }
-  },
-  "fcit_6215": {
-    "lastYearStats": {
-      "appearances": 9,
-      "starterAppearances": 0,
-      "goals": 1,
-      "assists": 0,
-      "yellowCards": 1,
-      "redCards": 0,
-      "mv": 5.72,
-      "fm": 6
     }
   }
 }
